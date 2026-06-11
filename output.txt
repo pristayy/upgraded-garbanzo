@@ -1,0 +1,746 @@
+Total lines: 2529
+Section 3 lines: 313
+Section 4 lines: 313
+Sec3 header: | Course Title | Trainer | Run ID | No. of Documents | Dropbox Link | Course Date | Assigned To | Checked |
+Sec4 header: | Course Title | Trainer | Run ID | No. of Documents | Dropbox Link | Course Date | Assigned To | Checked |
+Total rows before dedup: 622
+Total rows after dedup: 368
+Sample date parsing:
+  Raw: '7 February 2026' -> Month: '2026-02'
+  Raw: '1 April 2026' -> Month: '2026-04'
+  Raw: '13 April 2026' -> Month: '2026-04'
+  Raw: '25 April 2026' -> Month: '2026-04'
+  Raw: '13 May 2026' -> Month: '2026-05'
+
+================================================================================
+SELECTED RUNS FOR ASSIGNMENT
+================================================================================
+Month	RunID	CourseTitle	Trainer	NumDocs	DropboxLink	FixesTrainerGap	FixesCourseGap
+2025-12	1256684	AI Content Creation for Productivity	Abel	78	https://www.dropbox.com/scl/fo/2zjlnbaj0hryuyfceb972/AA0BtZt-OT\_E9VZwsYc2HQY?rlkey=hw6kxm9436puhtl90b0z1n3s0\&st=rebcqtu9\&dl=0	True	True
+2025-12	1256695	Effective Presentation Skills	Nizam	72	https://www.dropbox.com/scl/fo/smyiqwc5596tupoow511j/AIXWbrjog4whFFxq7zuf9l4?rlkey=l520p5zhg7s8d9fba0ik013t1\&st=9ovedmcj\&dl=0	True	True
+2025-12	1258755	Effective Prompting Fundamentals	Irene David	60	https://www.dropbox.com/scl/fo/gxkb4iu812pi6cflayoug/AMJKiWI4WM8ShJvAQrhX1AY?rlkey=s4tb1okopzp3vzcchj7ivhp3u\&st=2um791vw\&dl=0	True	True
+2025-12	1260451	Effective People Management	Betsy Ng	84	https://www.dropbox.com/scl/fo/ky4ataotvt1vkt7knd9vd/AOLsN52u\_obeHIZugnk72bg?rlkey=00ym9nfxagjdq4hf2j3rxipid\&st=ln4qurci\&dl=0	True	True
+2025-12	1256702	Effective Prompting Fundamentals	Ng Kian Seng	69	https://www.dropbox.com/scl/fo/qkena9enzyanobuilwgsw/AB-1lAg6c1fOZIiWtj4RpZo?rlkey=158icutdygqdqjfmjv3bn2hgn\&st=o6i3676o\&dl=0	True	True
+2025-12	1256683	AI Content Creation for Productivity	Boaz Judah	66	https://www.dropbox.com/scl/fo/gpgrr1ajfuuxiczkz4yik/AEV2sH2zcbzP9jv4Mvf5vxs?rlkey=qtm771xfwioiul8gn1cbldu33\&st=7hay2yas\&dl=0	True	True
+2025-12	1256704	Effective Prompting Fundamentals	Patrick Chong	78	https://www.dropbox.com/scl/fo/d12swge03aop3bzsaifss/AI6vxda2sKI\_L\_vKTgGzBdU?rlkey=cg846py7ybl9kgcuf6y0i2iwj\&st=rgrhnjzl\&dl=0	True	True
+2026-01	1249167	Advanced Prompting Strategies	Kelvin Lim	39	https://www.dropbox.com/scl/fo/qucfdl6h3yhork5yinzjb/AAncpjtklOaMcQoCkZFdzJs?rlkey=26fa5hwakkdy5krb2h85vtgdg\&st=05fjigba\&dl=0	True	True
+2026-01	1206585	AI Content Creation for Productivity	Alvin Phang	69	https://www.dropbox.com/scl/fo/5q12cvo4n14kdjf7fz7jh/AOYFqOKnb1xOUfvelnuEnSM?rlkey=m658yulto8354len2gzxwqvq1\&st=9v0faiyi\&dl=0	True	True
+2026-01	1210996	AI Content Creation for Productivity	Boaz Judah	36	https://www.dropbox.com/scl/fo/vpio66h4h9deye8c1u7l1/ADf3L-5vzCPi0rlwtPUDVKM?rlkey=0o9goki863lx2oizbnd7gh5vy\&st=n2yds4ne\&dl=0	True	True
+2026-01	1206612	Create a Website Using WIX in 2.5 Days	Elaine Teo	27	https://www.dropbox.com/scl/fo/mo616xpamy08rlrc9q3s9/ALD2\_0AS06WQxpWIr8SSMGg?rlkey=4jr5m6rgvc0ctpeies6evcvsm\&st=n1kyp06p\&dl=0	True	True
+2026-01	1206543	Critical Thinking Skills for Effective Decision-Making	Dianna Lane	42	https://www.dropbox.com/scl/fo/41ozbda8zwcr77kkjw09t/AFPe4f9cVquzUfN2aR2yNWM?rlkey=2tz8lm6io35rhzesvkjxewtar\&st=o2u4wsvj\&dl=0	True	True
+2026-01	1206551	Digital Safety Fundamentals	Go Seng Bing	30	https://www.dropbox.com/scl/fo/zr628qmj0gkumf3n9knxg/ALCMNjcE2dRszHZFkDzwGNQ?rlkey=htih41e4kcab268m9vmy8kg3b\&st=jxb7l4xx\&dl=0	True	True
+2026-01	1206559	Effective People Management	Buvanesh Jayamogan	36	https://www.dropbox.com/scl/fo/ajs6nuy867gi33sh0r9np/AE3FE3bfJ9CPbxP7UiH21rY?rlkey=lp7p57fz84hlstba4t456hica\&st=4p0hjntw\&dl=0	True	True
+2026-01	1206598	Effective Prompting Fundamentals	Daryl Toh	36	https://www.dropbox.com/scl/fo/veafxnvi26kzyehhtsmot/APvNLjBE7PuU4fXx-Aqgwyg?rlkey=7p1ta4h2n86xqvsm74y7il06w\&st=0nvoy7yg\&dl=0	True	True
+2026-01	1206370	Fostering Good Relationship between Peers	Vikram Raj	18	https://www.dropbox.com/scl/fo/bt16awu4lh9p8i75tancg/ANIrqZZcs\_sg5JBC7g7v0h0?rlkey=ewrpenji51fo2h2i869lj7py8\&st=mctywwri\&dl=0	True	True
+2026-01	1249261	Implementing Effective Coaching Frameworks	Vince Shen	21	https://www.dropbox.com/scl/fo/k19teh2rnolpes12fx25a/AMtC88FLY7kDeByrLkWNRpo?rlkey=oyeyy8bi844u4m4tb791wiy99\&st=xw57k8ot\&dl=0	True	True
+2026-01	1248733	Mental Resilience and Workplace Wellness	Krystin Kee	30	https://www.dropbox.com/scl/fo/4jvwi9620y5fuy8dtjvcr/ALNQH718ZPwP\_RhR-DP1nAs?rlkey=2w4ti39tpeo7mnrx5njiz464b\&st=485r8tdy\&dl=0	True	True
+2026-01	1206373	Proven Affiliate Marketing Strategies	Daryl Kang	42	https://www.dropbox.com/scl/fo/jdgm2awrq4lum3dsv9vdj/AO4x9O7lE1huvoZjlDuAENY?rlkey=wxluo2my9hf6omt5kgndv6s9i\&st=m2bwxoj0\&dl=0	True	True
+2026-01	1206374	Proven Affiliate Marketing Strategies	Grace Koh	66	https://www.dropbox.com/scl/fo/ieplan0rpw105s4knjymo/ABgFCcYvZePZUmKA-6O\_jGQ?rlkey=3v1yrksp1rgf7fq77i6jny0be\&st=1bdsibxy\&dl=0	True	True
+2026-01	1248712	Proven Affiliate Marketing Strategies	Nelson Low	45	https://www.dropbox.com/scl/fo/zlq5yk5wip78c12qhb09h/AGU3H-T\_oXD7RrZ9TRW\_JeY?rlkey=n0o52aqk963uqrcjfytmypnqe\&st=3eaam44r\&dl=0	True	True
+2026-01	1223145	The Art of Persuasion	Timothy Thevathasan	55	https://www.dropbox.com/scl/fo/orrxspgitb30mdidqo18k/AG5YY02WC8ZTl9jYx7oaADw?rlkey=d9s910efgr8fh9mn8gep06ny6\&st=thahhxg5\&dl=0	True	True
+2026-01	1206496	Achieve Sales Targets With Proven Techniques	John Amos Tan	48	https://www.dropbox.com/scl/fo/0s8vdcthlm4sus29n0xkm/APjjFtJxnW7RedhFZqogtF4?rlkey=v4lg27tdyz5oyo7q2iyru6bgk\&st=hwv9dglm\&dl=0	True	True
+2026-01	1206501	Crisis and Conflict Management	Gold Poovan	33	https://www.dropbox.com/scl/fo/5jfextzknyer842bhlja0/ABfH4e0IsM9AKkI9FF-rmCw?rlkey=2k47jofydk0l8wlm2j1w5o11u\&st=8ypd28gp\&dl=0	True	True
+2026-01	1249388	Effective Productivity Techniques	Solomon Kang	45	https://www.dropbox.com/scl/fo/is240fcrwddqvbmktvwve/AADPSSm3Ij91cA8ESHkRJ4Q?rlkey=4276ytlxdzr9fc13xbqx2tpha\&st=wj1hgk0u\&dl=0	True	True
+2026-01	1259386	Foundations of Leadership: Leading the Way by Example	Edmond Tung	24	https://www.dropbox.com/scl/fo/q3tw0qhlwph03ibly97su/AJ2h3rEb3kIw6gA8q3Cg-MM?rlkey=07zsgm7wrnxvj54bx69zodxxr\&st=f5cpm7l9\&dl=0	True	True
+2026-01	1206625	Setting up TikTok Shop and Running Advertisements on TikTok	Usman Dione Choo	30	https://www.dropbox.com/scl/fo/90ma63mmj5px9ri45p82w/AAeZMIps7CD7II6tJJIwGG8?rlkey=wdsqn503o5v9afa4tdgyuohkv\&st=vgt09zgl\&dl=0	True	True
+2026-01	1245510	AI Content Creation for Productivity	Jerome Siew	39	https://www.dropbox.com/scl/fo/udg6vh9u4pht3m8z6bhp6/AFbsR9oyEzulGDhE6ibAdQ4?rlkey=h7p7ujztk7h4txlu1ji2le547\&st=q7xjlcsu\&dl=0	True	True
+2026-01	1223079	Critical Thinking Skills for Effective Decision-Making	Victoria Grace	51	https://www.dropbox.com/scl/fo/8tx9ckcy13f503ckav6nv/AFzhmTGMah3L3vmbLlCjLuE?rlkey=liab51rpc3h1bqm87fd10buza\&st=50bbfgiw\&dl=0	True	True
+2026-01	1248684	Effective Prompting Fundamentals	JC Tan	54	https://www.dropbox.com/scl/fo/qynqhsxd9cu0a7cc3f3lb/AMv-E\_Xw0DQrwmKaNm\_uMF8?rlkey=pqls3anyue4e83lbl58go6ili\&st=q59c51ln\&dl=0	True	True
+2026-01	1248678	Effective Prompting Fundamentals	Qisti Razan Putra	39	https://www.dropbox.com/scl/fo/3pl0bu1sy1kcnzcgehwn0/AM1KgIzzBLM8aQUXQSqqBCs?rlkey=u0dl0qwkxvci9i9pctamx5shh\&st=j2ovg47s\&dl=0	True	True
+2026-01	1211480	Proven Affiliate Marketing Strategies	Paul Lim	60	https://www.dropbox.com/scl/fo/ss3e2eh9q7rdmjb3cyl0w/AGMdzYddIZjSbmA05n7MMrM?rlkey=x18aa7vvcazdm25xt0sxgjbsx\&st=iqzm8kl2\&dl=0	True	True
+2026-01	1248686	Sake and Whisky Appreciation	Andy Ang	48	https://www.dropbox.com/scl/fo/atisr9bay982uof1c3ppm/ACFNYD\_-OxKMHNHfaLoyjXE?rlkey=anam9qttjc29cgc8igrgu7n8w\&st=rks5kl65\&dl=0	True	False
+2026-01	1248676	Wine Etiquette & Appreciation	Abraham Judah	24	https://www.dropbox.com/scl/fo/qzrukasv3gt1exo4t6jvd/AD3ASB2wZ-VxVDigwyH3ycM?rlkey=wt38gahf6ikdz43ya2dzmrl8l\&st=5xkl393r\&dl=0	True	False
+2026-01	1249170	Advanced Prompting Strategies	Jeet kaur	69	https://www.dropbox.com/scl/fo/72070q1ca1rpe55uvrguk/AHFkiheZ9ZVVWV30x\_5dxT8?rlkey=8uslcl1uc28s8t6w9420elykr\&st=lr3ct84i\&dl=0	True	True
+2026-01	1206613	AI Content Creation for Productivity	Jason Jeremiah Lim	87	https://www.dropbox.com/scl/fo/81ke46td1fb3m9bx5s0mf/ACYTADg9uLm7FjhqQWLhAVA?rlkey=o1vx6y5wr3a1no7e8rwmrrq0f\&st=455paxrp\&dl=0	True	True
+2026-01	1206566	Digital Safety Fundamentals	William Lee	27	https://www.dropbox.com/scl/fo/xtpo1elaf0r994dg6im0q/AGJO\_4fCB6J1zzG-OqTnHYE?rlkey=9awwpsng8bwrdxzcjw253vofm\&st=o094q4pq\&dl=0	True	True
+2026-01	1248701	Proven Affiliate Marketing Strategies	David Hu	45	https://www.dropbox.com/scl/fo/vjav00onegr6i3br4w5gd/AM5qjlrMCJLKajmytu0W36U?rlkey=vvbk0nc6jlbtco86300df7rtr\&st=axji0r63\&dl=0	True	True
+2026-01	1248734	Proven Affiliate Marketing Strategies	Ramli Nawee	63	https://www.dropbox.com/scl/fo/7f7hpa4pe8top6vs4gvkf/ADG8PpuqLFl5cGd-lwfBDbc?rlkey=7n1opwq9oy6wf2uzyg7par1d0\&st=584oxkpy\&dl=0	True	True
+2026-01	1206571	Effective Presentation Skills	Vikram Raj	50	https://www.dropbox.com/scl/fo/vr763juvf95cj8v5929g9/AA-pKWNuiQCpyLQUijwIFaQ?rlkey=67dof4raofr56j7qindoagh1b\&st=0rv05ab3\&dl=0	True	True
+2026-01	1211481	Search Engine Optimization (SEO) Basic Techniques	Kala Rani	42	https://www.dropbox.com/scl/fo/6yim5ta6is4xuk5yknefs/AJx5yfnPH1Wj28m-z9q16wo?rlkey=6iahnwe0r4nxv0s4ru7p6a792\&st=ak3weia4\&dl=0	False	True
+2026-02	1260582	Advanced Prompting Strategies	Abel	36	https://www.dropbox.com/scl/fo/bkkbbjtsg2xjdqa83xn9w/APRXPXzwjtUv\_KH2melc1Tw?rlkey=i933ojb594ty138cboffl8m98\&st=yuyfv8uj\&dl=0	True	True
+2026-02	1216916	AI Content Creation for Productivity	Daryl Kang	57	https://www.dropbox.com/scl/fo/hij7j4ouyusrtexnct0wg/ADDVWob5wDMTJIgtBPuY8Zs?rlkey=bsaxwnfyvhb279u9f9ubmdhpi\&st=1zv0kpeh\&dl=0	True	True
+2026-02	1216870	Create a Website Using WIX in 2.5 Days	Chen Chen	24	https://www.dropbox.com/scl/fo/q2sgsrspu1di199xj0ge6/ABsOgYS2OSdq7Mz3pGzNGRA?rlkey=fsnfa2bv4axzrer3v9887l8eh\&st=ixj1unyy\&dl=0	True	True
+2026-02	1215776	Critical Thinking Skills for Effective Decision-Making	Dianna Lane	21	https://www.dropbox.com/scl/fo/d5808wylqikc5xsp91gsa/AG-ghhQ5Hjn6gvSFYjoBk0U?rlkey=kuk6j1nh2cemaa47tql080q1e\&st=hi09m3rd\&dl=0	True	True
+2026-02	1216896	Digital Safety Fundamentals	Andrew Ang	12	https://www.dropbox.com/scl/fo/1wolz1bde7dvj77upg6js/ABjmWc7kJ\_dkNmfu2lVcpWs?rlkey=g6fvj4nta0n7uuldohxxc0e3s\&st=opytqtpk\&dl=0	True	True
+2026-02	1215047	Effective Presentation Skills	Vikram Raj	40	https://www.dropbox.com/scl/fo/6aol4fkgq43virr1v7csi/AM8JFmDeH-wzXvvrSHmB8gs?rlkey=0ozs8djr9bjox90ynlxc5ln2x\&st=13ap3u35\&dl=0	True	True
+2026-02	1273183	Effective Productivity Techniques	Abraham Judah	9	https://www.dropbox.com/scl/fo/1512ptc5fw94weofwewip/AMC84RSqyCNLrManr7wTS1M?rlkey=17g94gysshh453rvp65zndyg3\&st=ufwgzn7g\&dl=0	True	True
+2026-02	1215876	Effective Prompting Fundamentals	Alvina Fu	33	https://www.dropbox.com/scl/fo/j4ik8gkgnhw0eo8wptvii/AFdG3ZGCDoRzZL9jax5sHzs?rlkey=xxfzroz75l95ropox4u53jp0b\&st=ul6o2xjy\&dl=0	True	True
+2026-02	1215871	Effective Prompting Fundamentals	Jeet kaur	42	https://www.dropbox.com/scl/fo/ufk60gwo1vt533v2hq6np/ABgEAcW02l6D5EZwC-uDdso?rlkey=cxsvb7cs39w1uz7tvf4cb3ugd\&st=w055sx9e\&dl=0	True	True
+2026-02	1249427	Foundations of Leadership: Leading the Way by Example	Vince Shen	21	https://www.dropbox.com/scl/fo/fy228fh3cxbcbwlo1ufjh/AHZtqmM1L4TsZgJECJTCKDw?rlkey=rk69vy5s5clz3nttwszln89p1\&st=bmayh9zn\&dl=0	True	True
+2026-02	1261277	Mental Resilience and Workplace Wellness	William Chua	30	https://www.dropbox.com/scl/fo/pagqhk6o1xso8g3bhe4l2/AFgtqFuPdCndl-STuyFlXtE?rlkey=nnlx7e1xwixczr0b8iwpupbm7\&st=ilw9f0ae\&dl=0	True	True
+2026-02	1273455	Proven Affiliate Marketing Strategies	Alvin Phang	18	https://www.dropbox.com/scl/fo/9rnarl42eknh42nhuf31q/AAWp69kXfA-N50d\_2tnM3\_A?rlkey=8oy06yx7e7cry603r1fkog6bu\&st=wqg5qpap\&dl=0	True	True
+2026-02	1213332	Proven Affiliate Marketing Strategies	Nelson Low	21	https://www.dropbox.com/scl/fo/w1r0lcm15nzn7dkdrhul1/AD0SEXeHe0pUm3NzX9vnlPs?rlkey=x5vwerr1wduyk9tcchkdd8cld\&st=0y94rgqc\&dl=0	True	True
+2026-02	1262118	Wine Etiquette & Appreciation	Buvanesh Jayamogan	42	https://www.dropbox.com/scl/fo/gmtbxxnksoap3x53wk3s5/AMqilQ7tOeG8wsNfo9KfM\_4?rlkey=9jk1u3uwuteqs1o01ewsdpcgd\&st=3lx0znou\&dl=0	True	True
+2026-02	1261252	Effective People Management	John Amos Tan	18	https://www.dropbox.com/scl/fo/u9x26im0v10ip81ylxk5b/AH99Yl2udjKgn9Topi8ByNs?rlkey=ykbrhvhyvm5y0kurbcd5yt4b6\&st=r7pgks9r\&dl=0	True	True
+2026-02	1216857	How to Run Successful Facebook/Instagram Ad Campaigns to Increase your Sales Revenue	Kala Rani	30	https://www.dropbox.com/scl/fo/0gjydhte23aabi2jyuc5r/AGmHTdfc\_JukhhDNDaTQ4Fo?rlkey=kge96wrmporwd7m9a85a60trn\&st=k7lh33yx\&dl=0	True	True
+2026-02	1265226	Implementing Effective Coaching Frameworks	Alex Fong	12	https://www.dropbox.com/scl/fo/4w5sq2ilezw81b8iltiqh/AIBALiW47pgbzaxjtTx-fYA?rlkey=2cvn14kdhqb0nluky104k22ih\&st=b1nxxbs6\&dl=0	True	True
+2026-02	1216843	Run Successful Google Search Engine Marketing (SEM) Campaigns for PPC and Display Ads	Cheak Hong Ian	33	https://www.dropbox.com/scl/fo/3c5b56fxjbpa1dgygr1zx/ACF\_K5a5QCUpSu0L1LM0uPE?rlkey=q10nkiy4s8jbbyfjfl36jqjck\&st=a8pgm5zu\&dl=0	True	True
+2026-02	1265591	Advanced Prompting Strategies	Kelvin Lim	48	https://www.dropbox.com/scl/fo/17m2408z5vf8or8fr87ju/AI3Iajy-y54b2wLayhqYVMY?rlkey=eb3a3dzkyv2fg76q3nnxm2ktk\&st=pc3dlrez\&dl=0	True	True
+2026-02	1264507	Effective Productivity Techniques	Betsy Ng	12	https://www.dropbox.com/scl/fo/nohye2dcb40s8od6nhnd2/AAbaBe4UIbnwE-PDxKBzxV8?rlkey=s1gghy3dic573zogiwgsd2k58\&st=ycwlc282\&dl=0	True	True
+2026-02	1216795	Effective Prompting Fundamentals	Ng Kian Seng	45	https://www.dropbox.com/scl/fo/noasran1vb51unflawlkw/AGRgrgiWS3e904wwFGpgaaA?rlkey=c03o6dlvq78vm22h95xr5woxr\&st=l2jesngd\&dl=0	True	True
+2026-02	1216058	Effective Prompting Fundamentals	Paul Tan	42	https://www.dropbox.com/scl/fo/654ai73aej2fc4em1bmbs/ABbKx7NlKDB5zJjMWewfNx8?rlkey=difvzgrc3tw8hzp0isyr3mw8z\&st=3e37t1qg\&dl=0	True	True
+2026-02	1213315	Proven Affiliate Marketing Strategies	Paul Lim	54	https://www.dropbox.com/scl/fo/gkqvo3zoo01ff84lns27a/APkqcXMH1rn-nvJPGbsP04Q?rlkey=g98fsw8oydaq3u2d4z38dfv7m\&st=khsr4s3t\&dl=0	True	True
+2026-02	1260554	Wine Etiquette & Appreciation	Joshua Judah	24	https://www.dropbox.com/scl/fo/1pdqjfc9knb47ndezh6ar/AGsPsLevCSZs9AQzhnIpJCA?rlkey=sk7n6q4jak2kc86y3sfh6bi3r\&st=uuhxr8vr\&dl=0	True	True
+2026-02	1249311	Advanced Prompting Strategies	Ng Choon Huat	60	https://www.dropbox.com/scl/fo/8ytzu80jsj8vyy85xpvat/AOzGgOisKkHUb98ds5ICMBk?rlkey=qfj2b4zl2l547osa3avd5qr4q\&st=proq2o9d\&dl=0	True	True
+2026-02	1216907	AI Content Creation for Productivity	Jason Jeremiah Lim	24	https://www.dropbox.com/scl/fo/sf2rb8nzskvibkmpobq87/AB3xDan5ysl63J2gfAG2Rtc?rlkey=wz6s1v8twu1jneobo9kiudf7c\&st=2t9k8vp3\&dl=0	True	True
+2026-02	1216858	Digital Safety Fundamentals	Boaz Judah	36	https://www.dropbox.com/scl/fo/m4kyuptcfgmj31zhpzqxn/ALBDkNSQiRyA24IFMsPc\_B8?rlkey=6t6qtwdhpg6f02shes6m2rmwv\&st=zklcoj1u\&dl=0	True	True
+2026-02	1215832	Effective People Management	Krystin Kee	18	https://www.dropbox.com/scl/fo/vv9jbuo9nyhph32g98aki/ABc4Nj96JNJY\_6zg5yxeTyA?rlkey=envj31df2fkwz6e9hnfsfttww\&st=18rnpfkt\&dl=0	True	True
+2026-02	1259389	Foundations of Leadership: Leading the Way by Example	Edmond Tung	6	https://www.dropbox.com/scl/fo/qfp978x22fsp7loi3utii/AMmjcwsJwMoU5Pemo1yCEGE?rlkey=64w4o4oxqsz21cqwfbrh30hs3\&st=6ug4cz74\&dl=0	True	True
+2026-02	1260605	Foundations of Leadership: Leading the Way by Example	Gold Poovan	12	https://www.dropbox.com/scl/fo/s5bfncjzlhg3ewamkruz7/ANEOUGiOMvKar\_\_v33IS65E?rlkey=6q3jara2nfi80rc4haw0skwcr\&st=imkkr2j0\&dl=0	True	True
+2026-02	1215897	Introduction to AI Tools for Content Creation	Nicole Koh	63	https://www.dropbox.com/scl/fo/0ath5nbth6y0pxuf8tv1w/AGQ4FSB5K4mHj\_nskQygmLo?rlkey=la3ayy7mjv33pddqhj4r5g621\&st=ev2rl63b\&dl=0	True	False
+2026-02	1215888	Introduction to AI Tools for Content Creation	Ranford Neo	72	https://www.dropbox.com/scl/fo/imnlme9vpxnipjwrlm6la/AAm51RfwrQSlzsar\_fJiQSw?rlkey=2kjnnlgpwfk8bgl5ezsw74cda\&st=wtl6a9oq\&dl=0	True	False
+2026-02	1215895	Introduction to AI Tools for Content Creation	Wang Junjie	72	https://www.dropbox.com/scl/fo/sw1n8kfaxvxcbakg552me/AJAJnOlEFlP6abz-mYCJvqc?rlkey=z2nlzv5wk2qx91xv5xucc6bro\&st=hjdl40xm\&dl=0	True	False
+2026-02	1277788	Proven Affiliate Marketing Strategies	David Hu	24	https://www.dropbox.com/scl/fo/o9ou5cm5wes045rw2bubd/AO1\_NemW8Dk\_uyH70S-uCzM?rlkey=sz5vkgn6ycavbpjbxk8yw8ou7\&st=1lawflit\&dl=0	True	True
+2026-02	1213410	Crisis and Conflict Management	Vikram Raj	15	https://www.dropbox.com/scl/fo/tizvqfckpozw1mn8k9llf/AGxelN\_qhbXpVkkA3Z5kKYo?rlkey=8580c23a6ei7tnhh8503847jj\&st=5iqc7518\&dl=0	True	True
+2026-02	1264515	Fostering Good Relationship between Peers	Vikram Raj	18	https://www.dropbox.com/scl/fo/lbcdc4tbumtlel00nt1f0/ALJG5Y1YDlMdUOeZ3G1BoQo?rlkey=tf3d8ejqu42c763cgpwjyvdtv\&st=yymgohoj\&dl=0	True	True
+2026-03	1300575	Advanced Prompting Strategies	Alex Fong	30	https://www.dropbox.com/scl/fo/kvsh53ep7gqt2d7q1m3bi/AGs-rFy9ZyFQ6W61c8Glr2Y?rlkey=mobcdekdp8upes7inw5xrqhqe\&st=nso95t0f\&dl=0	True	True
+2026-03	1282381	Advanced Prompting Strategies	Betsy Ng	51	https://www.dropbox.com/scl/fo/xg1bg6l1uzuhn43jhzf5a/AK23YUWhFt5RdNA7gJBWSSQ?rlkey=qyzwnruxl2eogzlf0xpch1e3m\&st=eogugefd\&dl=0	True	True
+2026-03	1232428	AI Content Creation for Productivity	Boaz Judah	66	https://www.dropbox.com/scl/fo/yq69ejv3px9d4wxopxnr3/ADdZROPFgLp81Iw1OStoXjQ?rlkey=1bdapvfrbc1d4ngvgcfpnkv1g\&st=7krojzv2\&dl=0	True	True
+2026-03	1232356	AI Content Creation for Productivity	Daryl Kang	66	https://www.dropbox.com/scl/fo/tf5vyt6apdq8ymwhpnjmw/ABes0cw1NwWLI3HnNw7TLqM?rlkey=lss7v10xmmp6c1z2czyztyis0\&st=fnhv9bh8\&dl=0	True	True
+2026-03	1232350	AI Content Creation for Productivity	Gold Poovan	57	https://www.dropbox.com/scl/fo/6zizekjj2ncyvb8y8v5ic/AApGAeQ66sRxzEc9FqO5QoQ?rlkey=ai3x7hys7shv19mjno2mal7o2\&st=4kofdbf5\&dl=0	True	True
+2026-03	1232087	AI Content Creation for Productivity	Jason Jeremiah Lim	15	https://www.dropbox.com/scl/fo/7zyzpxyj048y18mv2hgg9/AGBc1hRgKEd-6pSuFJIqImQ?rlkey=08n950p4o6mwc8kwt4ig8drdc\&st=xf6bahym\&dl=0	True	True
+2026-03	1232113	AI Content Creation for Productivity	John Amos Tan	69	https://www.dropbox.com/scl/fo/iaghoyui4z7abh8u6sxow/AGsh994JuOvjLdIb-etX4wA?rlkey=6juhbtuc18w79m4ypv9tmy1xe\&st=b1yb6w4y\&dl=0	True	True
+2026-03	1281865	Critical Thinking Skills for Effective Decision-Making	Vikram Raj	12	https://www.dropbox.com/scl/fo/7qbi1j6jceg4j5etwcxho/AHUB0pkI6kLc1M0nheP7wUo?rlkey=r68fbj6jvltvkpob1m5g1n9st\&st=wwces1ur\&dl=0	True	True
+2026-03	1283285	Digital Safety Fundamentals	Chen Chen	24	https://www.dropbox.com/scl/fo/q1mddd3dwsifjlt2vigj1/AB\_F4jA2hPIG6Dql46YOMM4?rlkey=04ili2kolu7hezrjzbqma3g6j\&st=go70mki3\&dl=0	True	True
+2026-03	1231131	Digital Safety Fundamentals	William Chua	15	https://www.dropbox.com/scl/fo/1brv3d6sb15d8zxm3apo9/ACcqN6Fm1arKiQoG97flLNg?rlkey=81uefsefzotqpmbivzixq55bq\&st=l185kb16\&dl=0	True	True
+2026-03	1269028	Effective Productivity Techniques	Jeslyn Lim	9	https://www.dropbox.com/scl/fo/auhz6kf803c6rfiiezx3n/AE\_D0FgQrAgq\_ZcX\_4RedvM?rlkey=w5vnh3n3q83xz887n4hffbebu\&st=m53mgt5v\&dl=0	True	True
+2026-03	1231718	Effective Prompting Fundamentals	Daryl Toh	78	https://www.dropbox.com/scl/fo/kb2jjhhaaui3owt2cxo30/AEDvSwxfR7Hh5qLQ5rCUjkc?rlkey=woux4t9dksn3c9m4lqanm3u7q\&st=acshjo3x\&dl=0	True	True
+2026-03	1231716	Effective Prompting Fundamentals	Kelvin Lim	57	https://www.dropbox.com/scl/fo/9yi2lpo14ini0ej3hlc9r/AD\_jA5c5DaOxUMN2CgSgXfc?rlkey=1ypdj4ufckztinp0bxg8vcmvb\&st=guunv1nl\&dl=0	True	True
+2026-03	1268935	Implementing Effective Coaching Frameworks	Serene Kwek	12	https://www.dropbox.com/scl/fo/0ikrcx12afpqedv1mm1yu/AK2t86A1f5zkN3313MlexjA?rlkey=s3sj3s8pkklx1a0vyna8c2nnm\&st=9fqizlsx\&dl=0	True	True
+2026-03	1268964	Innovative Written Communication Skills for the Modern Workplace	Dianna Lane	16	https://www.dropbox.com/scl/fo/pyctgo5v6e7r94v2zg7tx/AAc5oq82DIuE\_Xb6Swy3RbE?rlkey=pltcgh7sn9sd660w8sw6reee0\&st=6ihyhsbi\&dl=0	True	True
+2026-03	1230697	Mental Resilience and Workplace Wellness	Kenny Ong	9	https://www.dropbox.com/scl/fo/elcknex4dok1nxsozv2nw/AN3BmTCoKqAOWqUfbJ3h3fo?rlkey=tbbm4rnml8la5so7va2hmvymj\&st=s7tldc22\&dl=0	True	True
+2026-03	1271243	Proven Affiliate Marketing Strategies	Nelson Low	60	https://www.dropbox.com/scl/fo/x3jj80wiufdvtdqt5eq0w/AIex4mHv3qjiBkKkkPLHf-g?rlkey=1p6kkh5n2qhdqvf7758zntpev\&st=iuhcniv8\&dl=0	True	True
+2026-03	1231149	Proven Affiliate Marketing Strategies	Paul Lim	9	https://www.dropbox.com/scl/fo/h6tm5l25l9trqa4as4bfi/ADOkg0RxVzr-JNnw6bNe21U?rlkey=rrgc6qbg8jc6of9td3d24wrlo\&st=4u76fuwx\&dl=0	True	True
+2026-03	1283356	Effective People Management	Victoria Grace	24	https://www.dropbox.com/scl/fo/ra57x7kxh1s53cfcc548u/AAs1XVUtu0Lnz84ccSlNcbk?rlkey=rnz5j66w3fknhpmdomy9m8gg8\&st=nyejsows\&dl=0	True	True
+2026-03	1231055	Effective Presentation Skills	Buvanesh Jayamogan	12	https://www.dropbox.com/scl/fo/vypbx5jdl2u08hxho4tc5/AMN17NpUy83NWJ4q0cTw1Z0?rlkey=1t9epjcl56tujmapgs4e34hlf\&st=7j2hdfix\&dl=0	True	True
+2026-03	1269381	Foundations of Leadership: Leading the Way by Example	Krystin Kee	15	https://www.dropbox.com/scl/fo/eaf9tccebua98g9hc2yb5/APkr7FzCV0KcMM88vzboNRg?rlkey=dd4rubw2o0nkhk6bink6di64a\&st=u59d8pij\&dl=0	True	True
+2026-03	1281776	Advanced Prompting Strategies	Irene David	27	https://www.dropbox.com/scl/fo/8lsh1di88rolclocakz8h/AJclp\_eAfYQe6LnJtPmPW1c?rlkey=ytqo1nvt7xn07jwvn8j6t45ip\&st=fugls9dk\&dl=0	True	True
+2026-03	1281789	Advanced Prompting Strategies	Vince Shen	36	https://www.dropbox.com/scl/fo/ylk3423ks3253gtrlp4tp/ANE-cCB6UTKJ5v6cRhkjdic?rlkey=knm0rkowuqa9c5459rgm1qacw\&st=vgl948cx\&dl=0	True	True
+2026-03	1232150	AI Content Creation for Productivity	Joshua Judah	42	https://www.dropbox.com/scl/fo/qxky36iajumay1fn0ad1x/AO17vSXwSXMtfOTp0E49Zmw?rlkey=kwwbk6qcsnybiir8pu2mksa7x\&st=jzcr7720\&dl=0	True	True
+2026-03	1232085	AI Content Creation for Productivity	Kala Rani	30	https://www.dropbox.com/scl/fo/7imf1xwhajafaii391ssv/AC6akWQBquMQtu0UYoMQOYU?rlkey=gdwycd95clbxrqco22rz6iz93\&st=fqhzxk4p\&dl=0	True	True
+2026-03	1269030	Effective Productivity Techniques	Trish Ng	15	https://www.dropbox.com/scl/fo/rko9kwranyne4qlje0sgj/AMa4cPuAkygBuk22w9UJn0c?rlkey=u728oycc2wrxvsshu9kgtykfs\&st=jyyovvi1\&dl=0	True	True
+2026-03	1231717	Effective Prompting Fundamentals	Qisti Razan Putra	30	https://www.dropbox.com/scl/fo/uz94o9vvdszatf2yuymm7/AMKQttrX1QG5mJ6MNH\_236o?rlkey=60k2wi7nigcrsn2cnjikyz92z\&st=9mvxeg6d\&dl=0	True	True
+2026-03	1231194	Proven Affiliate Marketing Strategies	Usman Dione Choo	60	https://www.dropbox.com/scl/fo/xeoe634dtknspwcfbf0nk/AOQTO0X82Uy126GsojeFKbw?rlkey=fghkc4gdrovp8au5gct1kyk01\&st=d65e2e3g\&dl=0	True	True
+2026-03	1277673	Advanced Prompting Strategies	Abel	78	https://www.dropbox.com/scl/fo/gzrwy8hfiunapesvh3nhb/AAln9NJpI4v4seDaLem0gko?rlkey=5x0sfgz41j2mxw95xaqxmh0a5\&st=rh19t1zx\&dl=0	True	True
+2026-03	1231680	Digital Safety Fundamentals	Go Seng Bing	39	https://www.dropbox.com/scl/fo/xfojsv9t098wwk9z16n7c/AFIpmSQewuYSPqKUua\_JruM?rlkey=byrwfpxef6g9zj6439b8zt6f4\&st=b9y8ke29\&dl=0	True	True
+2026-03	1231691	Digital Safety Fundamentals	JC Tan	33	https://www.dropbox.com/scl/fo/4qqv6o2125v5wq9uzeppt/AJ2LxPD922zgyakxaYd985I?rlkey=7gqxgtzx38wdrapa227rahxh0\&st=74oktf4x\&dl=0	True	True
+2026-03	1231142	Digital Safety Fundamentals	Paul Tan	45	https://www.dropbox.com/scl/fo/xvn240657f794xa4apscc/ADwwBaZQrNoCo7WvxqSWDyQ?rlkey=kfxymcpeinszylk8o47gmzm2n\&st=pb1t8xte\&dl=0	True	True
+2026-03	1277700	Effective Presentation Skills	Timothy Thevathasan	12	https://www.dropbox.com/scl/fo/q5nmeffm6bz860tzh6tvf/AH93mcWxo6fn4a3otThLMlQ?rlkey=4a40pqqse1egvjgmcuevytedq\&st=6j1wftyl\&dl=0	True	True
+2026-03	1268930	Implementing Effective Coaching Frameworks	Dennis Yap	24	https://www.dropbox.com/scl/fo/nhjxs4junax4nxtqxeh88/AGXKKyRLMxKZ427OivpwKX4?rlkey=o6earhjlbrz7two37kskszaw8\&st=ze8iivvy\&dl=0	True	True
+2026-03	1271246	Introduction to AI Tools for Content Creation	Edmond Tung	60	https://www.dropbox.com/scl/fo/ro4y2ud4as74c9qmqxojp/AF8Co0oCQf1r\_d1ugHaSEsA?rlkey=e0llvwyhwns5plnvkcxypgjd1\&st=s5i2aloo\&dl=0	True	False
+2026-03	1298020	Introduction to AI Tools for Content Creation	Jayden Khor	33	https://www.dropbox.com/scl/fo/b6992stn26a9gghhmvqti/AMmzAtPaFzW-IRv7Cz-7cjU?rlkey=a0dn1g8wzgwpx0jlbkqkc2if9\&st=whccbwji\&dl=0	True	False
+2026-03	1230509	Introduction to AI Tools for Content Creation	Kelvin Ling	78	https://www.dropbox.com/scl/fo/87dtvc9j2zlbvsf25sr1z/AAxaygO7loQwQb8N9vX4p5Y?rlkey=1fxe84c36hz2znv2v3ugipkcj\&st=yl8n442f\&dl=0	True	False
+2026-03	1281909	Introduction to AI Tools for Content Creation	Nicole Koh	30	https://www.dropbox.com/scl/fo/vjyfjdg79ikjjkn9fw8s0/ANBA8mWYLfZEUVvlOO4G5a0?rlkey=5fhqm7cqr9wujpcr3h4ao51a6\&st=db40vrpb\&dl=0	True	False
+2026-03	1230360	Introduction to AI Tools for Content Creation	Wang Junjie	63	https://www.dropbox.com/scl/fo/lfwfzng2xfnuz3vt358br/AHwWpg5JFkiThmbmuEeiY7A?rlkey=1vqx7ov1qzo3lgb6rovpbnkw3\&st=jkqi9rbi\&dl=0	True	False
+2026-03	1231704	Proven Affiliate Marketing Strategies	Grace Koh	60	https://www.dropbox.com/scl/fo/vur165tth4xmst8bi5kcm/AMZpCb\_BmKrVnjDp9w9haKg?rlkey=y5shfmqmvexgvshd802du6sox\&st=3s24age2\&dl=0	True	True
+2026-03	1231191	Proven Affiliate Marketing Strategies	Ramli Nawee	33	https://www.dropbox.com/scl/fo/nshjxllokt9wrzln2o7xl/ADP4vvJD\_w\_fky3ihwsdcZA?rlkey=xpbbfvcwdbjnp25cdt3a3zhft\&st=2525xz32\&dl=0	True	True
+2026-03	1287178	Crisis and Conflict Management	Vikram Raj	30	https://www.dropbox.com/scl/fo/hb2mr8ukwyyhvxpsf6u2g/AFhkjss6rBPD7vM57itGbo4?rlkey=4n8zyrot6pk1lyd7308ta2x6n\&st=6jv84hcy\&dl=0	True	True
+2026-03	1230784	Effective Employee Communication Strategies	Vikram Raj	15	https://www.dropbox.com/scl/fo/voqija4y34wro78wfklh3/AC2VQkqj6TA-vETvWTpUAac?rlkey=0flwyznp97cwpblz629h8s31m\&st=yd7d74fo\&dl=0	True	True
+2026-04	1270697	Advanced Prompting Strategies	Abel Judah	57	https://www.dropbox.com/scl/fo/5ox4cdi16lbsr9l2hba5f/AIDaFQgzTo01MjhUR2kmChg?rlkey=3rtxqqv0q9ou58ksb6hvkj9tk\&st=a6rk0366\&dl=0	True	True
+2026-04	1270893	Advanced Prompting Strategies	Abel Judah	57	https://www.dropbox.com/scl/fo/dpsb9mrdkyupg96kp1ewf/AGDNAWC\_h18i5hrosY49\_Ww?rlkey=hpltvb1l1ei91oq2qz9jn6g8o\&st=ogsj8vyf\&dl=0	True	True
+2026-04	1270917	Advanced Prompting Strategies	Daryl Toh	78	https://www.dropbox.com/scl/fo/tvikdvfv4ne0312prde2u/AB-T0UJRyhuG174KiCJx8Dc?rlkey=4o729zxhsnp3zyfzmw55x8k97\&st=42cfywbj\&dl=0	True	True
+2026-04	1270853	Advanced Prompting Strategies	Wang Junjie	48	https://www.dropbox.com/scl/fo/zo0xd44bfb4f24fmr0w18/ANInkLgTpepZ0NejMISFMjs?rlkey=mi4el628dayifyo0fm6c1r37a\&st=qm26yk6t\&dl=0	True	True
+2026-04	1237965	AI Content Creation for Productivity	Boaz Judah	78	https://www.dropbox.com/scl/fo/820oqo0819j4csidrj7aa/AHOP716Ik2CSM1oh5x4aGfE?rlkey=you7600gojztnx053n6gj4sj3\&st=mbdww7ks\&dl=0	True	True
+2026-04	1318464	AI Content Creation for Productivity	Buvanesh Jayamogan	45	https://www.dropbox.com/scl/fo/ib0baeboss0wq5tmfftmh/AB\_KdUBtcBxZH2qu0iPG\_tE?rlkey=8oz10x8vauwbww444t2ni5zpa\&st=64w0fy9o\&dl=0	True	True
+2026-04	1238020	AI Content Creation for Productivity	Daryl Kang	69	https://www.dropbox.com/scl/fo/ale14f5etiulb0kexdsue/AIQVSp8XufTBp5mQjosYddg?rlkey=rbq2davktcvviaqvxj5hqttrh\&st=el9sb0c8\&dl=0	True	True
+2026-04	1237556	AI Content Creation for Productivity	Jason Jeremiah Lim	66	https://www.dropbox.com/scl/fo/q3if64roez9lufs2213jk/APCux6COLwZnghC\_JY1bw9c?rlkey=saqo6uruoxfeeez25hxodfc9j\&st=x51jqnvc\&dl=0	True	True
+2026-04	1237354	Digital Safety Fundamentals	Qisti Razan Putra	12	https://www.dropbox.com/scl/fo/9nxo05zs7966jqquqh65t/AEpJGt9Ze2fx-eu4x3Iup9M?rlkey=phu92s4fyf0c9sbjlc65fq507\&st=i47fbiwp\&dl=0	True	True
+2026-04	1281918	Effective People Management	William Chua	48	https://www.dropbox.com/scl/fo/vrbekcdsfi92v92xt9lwr/AKeTec95n65bqs6DkbJ0WdY?rlkey=t990w49snj5mvx9vhqubopb33\&st=p4z5gxdu\&dl=0	True	True
+2026-04	1237370	Effective Presentation Skills	Timothy Thevathasan	40	https://www.dropbox.com/scl/fo/hfeicp6j55orwmkahmdzh/AJKvfQ\_a0YhVDYmiEM1DuaQ?rlkey=iayrwevqa4lwg7bqblxpl49pa\&st=ddqcfs7x\&dl=0	True	True
+2026-04	1283369	Effective Productivity Techniques	Joey Cai	3	https://www.dropbox.com/scl/fo/ohec6cc7k5l829z47ku8l/AByVMxJ\_v87KUBoi\_gb5Wi4?rlkey=6v9zb2ced6mzhrhgkkmd1xdcf\&st=06k9hka3\&dl=0	True	True
+2026-04	1316324	Effective Prompting Fundamentals	Chua Robin	60	https://www.dropbox.com/scl/fo/c0tko5es79hdouzbwv6k3/AJ1sX2OYguJSNE6wAqEVlrY?rlkey=pldoosu4iine60nqvt1nlrub0\&st=zdy3bavq\&dl=0	True	True
+2026-04	1269448	Effective Prompting Fundamentals	Joshua Judah	54	https://www.dropbox.com/scl/fo/jj8t17fdtuunyr3lx82aj/ABPiRGHJ0oACSVBlJzZguMw?rlkey=u62s30t5r389etaauohfs1j75\&st=7fxocl7y\&dl=0	True	True
+2026-04	1269638	Effective Prompting Fundamentals	Joshua Judah	63	https://www.dropbox.com/scl/fo/u0vxjz671p88h2ed0f2rq/ANJYRlRr8DqXTvPm0Nm9soY?rlkey=1by2zt181r6z08tglckhxkukj\&st=d6xc47hz\&dl=0	True	True
+2026-04	1269631	Effective Prompting Fundamentals	Linda Yeo	72	https://www.dropbox.com/scl/fo/jixo9y02kgp93extbe9wk/APXfeKXZk9rELYHThjLTA88?rlkey=95p676b721rqpmonb5679hbjg\&st=kck7z43b\&dl=0	True	True
+2026-04	1269457	Effective Prompting Fundamentals	Ng Kian Seng	51	https://www.dropbox.com/scl/fo/w3ottjawjcokomo0qf0id/ADLNfOGzGOL5lfYUjBY-Wko?rlkey=afebu82fbos0zz863wfflcg2x\&st=heftacvy\&dl=0	True	True
+2026-04	1271032	Proven Affiliate Marketing Strategies	Alvin Phang	72	https://www.dropbox.com/scl/fo/f4r9mzxdfbdsthql0ob12/AG0O-ZqUfkplxWi1AuwurRc?rlkey=4n83b6stoionqnmx70ohne5pr\&st=wm5ybi5a\&dl=0	True	True
+2026-04	1271017	Proven Affiliate Marketing Strategies	Grace Koh	90	https://www.dropbox.com/scl/fo/26dm7b00v81rfxo9rulh1/ALwXIqZxQgq\_Z2c0LEmoO\_I?rlkey=gj3st66t6k5hr9xpav2uvg3lz\&st=pj0cbz3w\&dl=0	True	True
+2026-04	1281923	Critical Thinking Skills for Effective Decision-Making	Gold Poovan	24	https://www.dropbox.com/scl/fo/uoncbw7tzmp3ju64010fz/APHapy88Z\_RQjoTrb665zxU?rlkey=a08qyfz43lm55ofrl08dgogec\&st=mtxubbxb\&dl=0	True	True
+2026-04	1271015	Implementing Effective Coaching Frameworks	Serene Kwek	15	https://www.dropbox.com/scl/fo/p6kxc4k18zn1xdzrloigz/AHIut1l8kmg9DbZxDEWJy6w?rlkey=xec051yxb6kqulzy4fuo6drl5\&st=6w19ounf\&dl=0	True	True
+2026-04	1300565	Setting up TikTok Shop and Running Advertisements on TikTok	Nelson Low	18	https://www.dropbox.com/scl/fo/dnuleorvdsm24t7aoyzy3/ANr4r3ABtcIRCjElJ6AMZeU?rlkey=w5q8fog3cu98w61yip7axnxe5\&st=dadgcv2w\&dl=0	True	True
+2026-04	1237970	AI Content Creation for Productivity	JC Tan	54	https://www.dropbox.com/scl/fo/tmf45x4lwr0fce3nvymt6/AGwsaLkLs6Q1RiEcWR\_Uh-w?rlkey=7rpowezwjus5mwm51nfb8a2yg\&st=9u2dyt7b\&dl=0	True	True
+2026-04	1238023	AI Content Creation for Productivity	Ng Choon Huat	66	https://www.dropbox.com/scl/fo/89grirxqhwufhkav1l6wi/AJWQW\_neMEY0gDQmWdLSswg?rlkey=fcjd4mmfhpccsmda5izz7rt6c\&st=rnp6saju\&dl=0	True	True
+2026-04	1269684	Effective Prompting Fundamentals	Nizam	66	https://www.dropbox.com/scl/fo/dog6bygcswdvwrlvjwh1e/AF7qSuzUS7iVZX4ZvuQDIZg?rlkey=isb14f37qk2rrwrcoj7n6v6rh\&st=rlsfqj2j\&dl=0	True	True
+2026-04	1269632	Effective Prompting Fundamentals	Vince Shen	48	https://www.dropbox.com/scl/fo/u03i7wlj6198sx6w9ut1w/AIRH6drXMVpSaBcKDo\_nQdw?rlkey=tdbgnrg2htlkid9x1qswajair\&st=wwokblw4\&dl=0	True	True
+2026-04	1271018	Proven Affiliate Marketing Strategies	Paul Lim	57	https://www.dropbox.com/scl/fo/8sujoxqo9wstfwtzmh580/AOCrs42aQ3AfJI9XW6oDw1g?rlkey=edlz0nc7sk2wde8f16nkya5m2\&st=0z7gamc5\&dl=0	True	True
+2026-04	1298725	Proven Affiliate Marketing Strategies	Usman Dione Choo	33	https://www.dropbox.com/scl/fo/nqbylrvbc7xmp53adn6ad/AIhyeD2qwBfalxFyCTKAWXE?rlkey=2t3hj0v1agta3xnx2sfjx8pk9\&st=r1l85vkx\&dl=0	True	True
+2026-04	1270954	Advanced Prompting Strategies	Alex Fong	63	https://www.dropbox.com/scl/fo/zyvdd6rgorl3pi7fdhnu5/APMhtfpCLHhxJwizETX7W9s?rlkey=tz0i338njr7fzpr5vtejyje6p\&st=at0cnx9p\&dl=0	True	True
+2026-04	1306033	Advanced Prompting Strategies	Jeet kaur	69	https://www.dropbox.com/scl/fo/qr42y2jkfpf8o329lqlnf/AOsAlOsrELM1fJReXNV\_pm4?rlkey=hiclv0u1cbc828efbyn6g0x7t\&st=8w3dgkc3\&dl=0	True	True
+2026-04	1270883	Advanced Prompting Strategies	Kelvin Lim	75	https://www.dropbox.com/scl/fo/99j8n11dh2xtzu4nerjm9/AK7NtH0k8vuoEhR4I1WBFzk?rlkey=fxh2p2uwm4o6m73mz7rnca63s\&st=16i7f7to\&dl=0	True	True
+2026-04	1237547	AI Content Creation for Productivity	John Amos Tan	69	https://www.dropbox.com/scl/fo/a5j40iih4bwpwfmhss4l2/AIsa2NjJ4y5LlM3rRWNdEdg?rlkey=l84x7y1f0vq8mp78qoe77almx\&st=d09u6ig9\&dl=0	True	True
+2026-04	1237355	Digital Safety Fundamentals	Chen Chen	33	https://www.dropbox.com/scl/fo/nqcce56pv4q81geqx4r0c/AH5D813DtpuqjOL5UMnEBkQ?rlkey=f3gwh8tbm925ccvxohyfeq6k5\&st=67isucyn\&dl=0	True	True
+2026-04	1271190	Innovative Written Communication Skills for the Modern Workplace	Boaz Judah	9	https://www.dropbox.com/scl/fo/pcopwe43ouug0rebljw4v/APMwyF0RZ2\_7n6FshD0G1ns?rlkey=dsw67va2vogp98eeiaz78rutr\&st=fsdji0it\&dl=0	True	True
+2026-04	1270767	Mental Resilience and Workplace Wellness	William Chua	27	https://www.dropbox.com/scl/fo/811amm7cl0l7tkm7uvcws/AF4GYPlPxjl6\_H30SfHc1wA?rlkey=jbl7nfxxm52fyslny3y30tfp2\&st=9y9eeefg\&dl=0	True	True
+2026-05	1272466	Advanced Prompting Strategies	Abel Judah	78	https://www.dropbox.com/scl/fo/lrgjphczjtaozrs8sd5em/ALvPs4JHWFhDGMZE0j6\_JqU?rlkey=19s42zayh67fg1qxewvjlz9sf\&st=o6a4om7t\&dl=0	True	True
+2026-05	1314472	Advanced Prompting Strategies	Alvina Fu	51	https://www.dropbox.com/scl/fo/ypiflp2lyjxrnaewap1mq/AMnjHAH9kJvLk85AH-XuauA?rlkey=k93sj74yc931ra9macnhm9oox\&st=hge6ottu\&dl=0	True	True
+2026-05	1272462	Advanced Prompting Strategies	Jeet kaur	66	https://www.dropbox.com/scl/fo/uxctjbxhh7lr3pb9gw40t/AC9NQN-j3X2FtwxuzjeQePI?rlkey=g3x7fg4mashjz97a22schcwq4\&st=nedung24\&dl=0	True	True
+2026-05	1272387	AI Content Creation for Productivity	Alvin Phang	42	https://www.dropbox.com/scl/fo/jkncmfu51sdne1bitk03c/AG-BZkVPyy\_uziEvD1P7glI?rlkey=hctncnq5iaah33t3w6ccv6e8v\&st=wu5n5ww9\&dl=0	True	True
+2026-05	1272393	AI Content Creation for Productivity	Boaz Judah	78	https://www.dropbox.com/scl/fo/vnzqwgh7eejpgfvrhl0sg/AD-k-vlZyFMnEEQI0XQw\_zo?rlkey=94n24j3hplay5h6uakd2ruyu0\&st=3ftpvjfh\&dl=0	True	True
+2026-05	1272406	AI Content Creation for Productivity	Daryl Kang	69	https://www.dropbox.com/scl/fo/85svlvrniklq0di2ozfak/AOM4-ht1fCforw0VsTtiBVw?rlkey=vxavnkz528fdnkcrc9fy1ihag\&st=3957n7iq\&dl=0	True	True
+2026-05	1271854	AI Content Creation for Productivity	Joshua Judah	36	https://www.dropbox.com/scl/fo/e9n8er8yrk0rr42az8qyb/AGwt-iorzI1YOUIkbWiqLTE?rlkey=51tzksrcn9fjbjc4tiw52k4ft\&st=ldx4zex9\&dl=0	True	True
+2026-05	1285677	Critical Thinking Skills for Effective Decision-Making	Vikram Raj	21	https://www.dropbox.com/scl/fo/63ytcsjiskfotlu1i7ycl/AH6XDimzbjf4CdWA3nh7OSY?rlkey=iichdacrsmstexn7jip7e2hps\&st=2wd68z88\&dl=0	True	True
+2026-05	1285673	Effective People Management	William Chua	51	https://www.dropbox.com/scl/fo/jwatn98bh3e463nwb3kal/AEGOMm558FKw-1FwYZ5VB58?rlkey=qm9ijtxjn549ucjzuf0497ene\&st=bym8urql\&dl=0	True	True
+2026-05	1272442	Effective Productivity Techniques	Chua Robin	24	https://www.dropbox.com/scl/fo/rz4ae9w972ud3gk34x8hb/APREJfwcPWoSDoBxS\_\_O2nE?rlkey=mxk2gibi95v79mou55b27h3ji\&st=y2c5qagu\&dl=0	True	True
+2026-05	1272423	Effective Prompting Fundamentals	Daryl Toh	60	https://www.dropbox.com/scl/fo/rgebxlgsh9k83ui3t2hty/APoEQA\_pqDkdPFCa4-GK2b8?rlkey=zj2edjkf56wwawd3li035lffy\&st=u952sg4u\&dl=0	True	True
+2026-05	1272426	Effective Prompting Fundamentals	Doreen Lim	69	https://www.dropbox.com/scl/fo/nd4e9g2fz99j00bniwk07/ANDTp0r40jJ7xEzuODQNy2o?rlkey=gno35mko7sew3u3yp7g98xa2j\&st=z1wuod7r\&dl=0	True	True
+2026-05	1271946	Implementing Effective Coaching Frameworks	Victoria Grace	21	https://www.dropbox.com/scl/fo/25nutahbsmnznhly0qqno/AIkf7zQ4afRKgu8h6P6B-cM?rlkey=g7vu9inkqwb5amganmi9lkc0e\&st=46wgi825\&dl=0	True	True
+2026-05	1324879	Proven Affiliate Marketing Strategies	David Hu	39	https://www.dropbox.com/scl/fo/32ec9mu8h4n1aakpxav9n/AB54Q\_heU1Gg9YgcUfcOU9w?rlkey=pq66h2srz16p6wdavhrk66t8r\&st=c8ze3vgy\&dl=0	True	True
+2026-05	1271972	Proven Affiliate Marketing Strategies	Grace Koh	81	https://www.dropbox.com/scl/fo/pxh8ebjbzcty2u8trkvfn/AIdzZaEb4cgkMklc6r\_X\_CU?rlkey=8fszw64n30wjxt6wceo6v8aws\&st=nudp7yaj\&dl=0	True	True
+2026-05	1272374	Digital Safety Fundamentals	Paul Tan	27	https://www.dropbox.com/scl/fo/u4oksx2361p51w39goyty/ALCAr1Jhe-4gxU-fD4fdeME?rlkey=5h7tdiw3yhj32vz0wdnjs0wrd\&st=ej0zhrom\&dl=0	True	True
+2026-05	1272419	Effective Prompting Fundamentals	Buvanesh Jayamogan	63	https://www.dropbox.com/scl/fo/tip5lqund3xiemuizodl9/ACnxpzw3QuMqg8Fl4DCWstg?rlkey=bfw4y5k3ysyuhmd6zwy6smr7i\&st=9lhdt7z9\&dl=0	True	True
+2026-05	1272435	Effective Prompting Fundamentals	Jason Jeremiah Lim	51	https://www.dropbox.com/scl/fo/qcux8hlowxyvgucdmd1qo/APIVyc6aBCuVZCdruS27oB8?rlkey=thpo8qrd5vxryfds38uvkgpud\&st=gs8y1afz\&dl=0	True	True
+2026-05	1271959	Setting up TikTok Shop and Running Advertisements on TikTok	Usman Dione Choo	27	https://www.dropbox.com/scl/fo/fsjf1jxnyhvn9lp4bkwhj/AIlaJrwDgRbXfKbi4O\_ZlRY?rlkey=n6l6n0idmu46ag0affgx7n4ct\&st=pxcoa1or\&dl=0	True	True
+2026-05	1272472	Advanced Prompting Strategies	Kala Rani	51	https://www.dropbox.com/scl/fo/ofoj45zathptnfmozo16y/ALjZV5eICbZC8gAl1PiAGts?rlkey=ztts5udmnrp9pzvbymvd59ajf\&st=ga98sab6\&dl=0	True	True
+2026-05	1329083	AI Content Creation for Productivity	Nelson Low	48	https://www.dropbox.com/scl/fo/d901xsrmtlcrtdpcrgwpx/AGXwJ1aIk\_CO9pVm1I-LmWM?rlkey=vvke3zbo8rahx9y1i3e30ftk7\&st=m1nsyob6\&dl=0	True	True
+2026-05	1272385	AI Content Creation for Productivity	Ng Choon Huat	66	https://www.dropbox.com/scl/fo/x3hhs3egyovj9e5z0r0e4/AOW2mTczW7XBt\_WlVgiV368?rlkey=1itii6tv88o4mwpipou1u2dn3\&st=y0l4ua17\&dl=0	True	True
+2026-05	1271852	AI Content Creation for Productivity	Qisti Razan Putra	36	https://www.dropbox.com/scl/fo/ijtyg3kc19fb1vq7w84gm/APmONLXdTAJScEiJzK\_Y5Io?rlkey=w65wh1a1z4l4ykv209c4lrlon\&st=6f9fjdxj\&dl=0	True	True
+2026-05	1271998	Proven Affiliate Marketing Strategies	Paul Lim	69	https://www.dropbox.com/scl/fo/zeedvze1ofgd7skfq3bqa/AIPlXOIiOb\_CXsOIBINoawg?rlkey=y49hvd6k51y3t0wg41ho71fs3\&st=2qzjsxg6\&dl=0	True	True
+2026-05	1326289	Advanced Prompting Strategies	Amirul	36	https://www.dropbox.com/scl/fo/b03z6yzr80jp9hktn982u/ADkI2onxquuRSToJ0qDUrtw?rlkey=nbqpb9klxifwf0d2gxmuakc67\&st=htebnhwc\&dl=0	True	True
+2026-05	1272474	Advanced Prompting Strategies	John Amos Tan	78	https://www.dropbox.com/scl/fo/8bvoeo78jvgeephefy7t0/AH7i9vvSar918silF6NV9-w?rlkey=8n7eaao0ukly92k4dtqn1pjkg\&st=z493n6qt\&dl=0	True	True
+2026-05	1339767	AI Content Creation for Productivity	Gold Poovan	33	https://www.dropbox.com/scl/fo/t1uwt3fwbbpvrd5wq0e0w/AGgJgVEsPLSoNeywfDMTZZo?rlkey=phm3yzesxzyxk3bkfqzmetuv7\&st=tcl2ndds\&dl=0	True	True
+2026-05	1272388	AI Content Creation for Productivity	Nicholas Lim	27	https://www.dropbox.com/scl/fo/undgh833c1ai7x778ubsu/AAb5FjvmYmvK2fQaariB8ZQ?rlkey=hxa0uu32zbcewk0fyn5i9sgtu\&st=977zll6o\&dl=0	True	True
+2026-05	1272392	AI Content Creation for Productivity	Ranford Neo	66	https://www.dropbox.com/scl/fo/41drh6ozlmv5mrlsjht5s/ADzSFNqINT9Qd9jUQdBhiPA?rlkey=i51efp375c91zcakfqgz1rrkf\&st=3ivgpw4c\&dl=0	True	True
+2026-05	1339451	Effective Prompting Fundamentals	Kelvin Lim	48	https://www.dropbox.com/scl/fo/rqr7lbvxcjgwlvdicanzr/AMLHZ5a-8dCSw8e1QM8rPLg?rlkey=ki4xvj0dhdk49rj0no7br69rv\&st=25ccyhvi\&dl=0	True	True
+2026-05	1272459	Mental Resilience and Workplace Wellness	Victoria Grace	20	https://www.dropbox.com/scl/fo/oqelt03bmzamzy8oenmhp/AD9jjBXDZBHKATZ1HEX9bT8?rlkey=elmde4m0xpc2hdbwaf4l4ewov\&st=62ctu0q9\&dl=0	True	True
+
+================================================================================
+SUMMARY TABLE
+================================================================================
+Month        RunID           CourseTitle                              Trainer                   NumDocs  FixesTrainer   FixesCourse
+--------------------------------------------------------------------------------------------------------------------------------------------
+2025-12      1256684         AI Content Creation for Productivity     Abel                      78       True           True
+2025-12      1256695         Effective Presentation Skills            Nizam                     72       True           True
+2025-12      1258755         Effective Prompting Fundamentals         Irene David               60       True           True
+2025-12      1260451         Effective People Management              Betsy Ng                  84       True           True
+2025-12      1256702         Effective Prompting Fundamentals         Ng Kian Seng              69       True           True
+2025-12      1256683         AI Content Creation for Productivity     Boaz Judah                66       True           True
+2025-12      1256704         Effective Prompting Fundamentals         Patrick Chong             78       True           True
+2026-01      1249167         Advanced Prompting Strategies            Kelvin Lim                39       True           True
+2026-01      1206585         AI Content Creation for Productivity     Alvin Phang               69       True           True
+2026-01      1210996         AI Content Creation for Productivity     Boaz Judah                36       True           True
+2026-01      1206612         Create a Website Using WIX in 2.5 Days   Elaine Teo                27       True           True
+2026-01      1206543         Critical Thinking Skills for Effective   Dianna Lane               42       True           True
+2026-01      1206551         Digital Safety Fundamentals              Go Seng Bing              30       True           True
+2026-01      1206559         Effective People Management              Buvanesh Jayamogan        36       True           True
+2026-01      1206598         Effective Prompting Fundamentals         Daryl Toh                 36       True           True
+2026-01      1206370         Fostering Good Relationship between Pe   Vikram Raj                18       True           True
+2026-01      1249261         Implementing Effective Coaching Framew   Vince Shen                21       True           True
+2026-01      1248733         Mental Resilience and Workplace Wellne   Krystin Kee               30       True           True
+2026-01      1206373         Proven Affiliate Marketing Strategies    Daryl Kang                42       True           True
+2026-01      1206374         Proven Affiliate Marketing Strategies    Grace Koh                 66       True           True
+2026-01      1248712         Proven Affiliate Marketing Strategies    Nelson Low                45       True           True
+2026-01      1223145         The Art of Persuasion                    Timothy Thevathasan       55       True           True
+2026-01      1206496         Achieve Sales Targets With Proven Tech   John Amos Tan             48       True           True
+2026-01      1206501         Crisis and Conflict Management           Gold Poovan               33       True           True
+2026-01      1249388         Effective Productivity Techniques        Solomon Kang              45       True           True
+2026-01      1259386         Foundations of Leadership: Leading the   Edmond Tung               24       True           True
+2026-01      1206625         Setting up TikTok Shop and Running Adv   Usman Dione Choo          30       True           True
+2026-01      1245510         AI Content Creation for Productivity     Jerome Siew               39       True           True
+2026-01      1223079         Critical Thinking Skills for Effective   Victoria Grace            51       True           True
+2026-01      1248684         Effective Prompting Fundamentals         JC Tan                    54       True           True
+2026-01      1248678         Effective Prompting Fundamentals         Qisti Razan Putra         39       True           True
+2026-01      1211480         Proven Affiliate Marketing Strategies    Paul Lim                  60       True           True
+2026-01      1248686         Sake and Whisky Appreciation             Andy Ang                  48       True           False
+2026-01      1248676         Wine Etiquette & Appreciation            Abraham Judah             24       True           False
+2026-01      1249170         Advanced Prompting Strategies            Jeet kaur                 69       True           True
+2026-01      1206613         AI Content Creation for Productivity     Jason Jeremiah Lim        87       True           True
+2026-01      1206566         Digital Safety Fundamentals              William Lee               27       True           True
+2026-01      1248701         Proven Affiliate Marketing Strategies    David Hu                  45       True           True
+2026-01      1248734         Proven Affiliate Marketing Strategies    Ramli Nawee               63       True           True
+2026-01      1206571         Effective Presentation Skills            Vikram Raj                50       True           True
+2026-01      1211481         Search Engine Optimization (SEO) Basic   Kala Rani                 42       False          True
+2026-02      1260582         Advanced Prompting Strategies            Abel                      36       True           True
+2026-02      1216916         AI Content Creation for Productivity     Daryl Kang                57       True           True
+2026-02      1216870         Create a Website Using WIX in 2.5 Days   Chen Chen                 24       True           True
+2026-02      1215776         Critical Thinking Skills for Effective   Dianna Lane               21       True           True
+2026-02      1216896         Digital Safety Fundamentals              Andrew Ang                12       True           True
+2026-02      1215047         Effective Presentation Skills            Vikram Raj                40       True           True
+2026-02      1273183         Effective Productivity Techniques        Abraham Judah             9        True           True
+2026-02      1215876         Effective Prompting Fundamentals         Alvina Fu                 33       True           True
+2026-02      1215871         Effective Prompting Fundamentals         Jeet kaur                 42       True           True
+2026-02      1249427         Foundations of Leadership: Leading the   Vince Shen                21       True           True
+2026-02      1261277         Mental Resilience and Workplace Wellne   William Chua              30       True           True
+2026-02      1273455         Proven Affiliate Marketing Strategies    Alvin Phang               18       True           True
+2026-02      1213332         Proven Affiliate Marketing Strategies    Nelson Low                21       True           True
+2026-02      1262118         Wine Etiquette & Appreciation            Buvanesh Jayamogan        42       True           True
+2026-02      1261252         Effective People Management              John Amos Tan             18       True           True
+2026-02      1216857         How to Run Successful Facebook/Instagr   Kala Rani                 30       True           True
+2026-02      1265226         Implementing Effective Coaching Framew   Alex Fong                 12       True           True
+2026-02      1216843         Run Successful Google Search Engine Ma   Cheak Hong Ian            33       True           True
+2026-02      1265591         Advanced Prompting Strategies            Kelvin Lim                48       True           True
+2026-02      1264507         Effective Productivity Techniques        Betsy Ng                  12       True           True
+2026-02      1216795         Effective Prompting Fundamentals         Ng Kian Seng              45       True           True
+2026-02      1216058         Effective Prompting Fundamentals         Paul Tan                  42       True           True
+2026-02      1213315         Proven Affiliate Marketing Strategies    Paul Lim                  54       True           True
+2026-02      1260554         Wine Etiquette & Appreciation            Joshua Judah              24       True           True
+2026-02      1249311         Advanced Prompting Strategies            Ng Choon Huat             60       True           True
+2026-02      1216907         AI Content Creation for Productivity     Jason Jeremiah Lim        24       True           True
+2026-02      1216858         Digital Safety Fundamentals              Boaz Judah                36       True           True
+2026-02      1215832         Effective People Management              Krystin Kee               18       True           True
+2026-02      1259389         Foundations of Leadership: Leading the   Edmond Tung               6        True           True
+2026-02      1260605         Foundations of Leadership: Leading the   Gold Poovan               12       True           True
+2026-02      1215897         Introduction to AI Tools for Content C   Nicole Koh                63       True           False
+2026-02      1215888         Introduction to AI Tools for Content C   Ranford Neo               72       True           False
+2026-02      1215895         Introduction to AI Tools for Content C   Wang Junjie               72       True           False
+2026-02      1277788         Proven Affiliate Marketing Strategies    David Hu                  24       True           True
+2026-02      1213410         Crisis and Conflict Management           Vikram Raj                15       True           True
+2026-02      1264515         Fostering Good Relationship between Pe   Vikram Raj                18       True           True
+2026-03      1300575         Advanced Prompting Strategies            Alex Fong                 30       True           True
+2026-03      1282381         Advanced Prompting Strategies            Betsy Ng                  51       True           True
+2026-03      1232428         AI Content Creation for Productivity     Boaz Judah                66       True           True
+2026-03      1232356         AI Content Creation for Productivity     Daryl Kang                66       True           True
+2026-03      1232350         AI Content Creation for Productivity     Gold Poovan               57       True           True
+2026-03      1232087         AI Content Creation for Productivity     Jason Jeremiah Lim        15       True           True
+2026-03      1232113         AI Content Creation for Productivity     John Amos Tan             69       True           True
+2026-03      1281865         Critical Thinking Skills for Effective   Vikram Raj                12       True           True
+2026-03      1283285         Digital Safety Fundamentals              Chen Chen                 24       True           True
+2026-03      1231131         Digital Safety Fundamentals              William Chua              15       True           True
+2026-03      1269028         Effective Productivity Techniques        Jeslyn Lim                9        True           True
+2026-03      1231718         Effective Prompting Fundamentals         Daryl Toh                 78       True           True
+2026-03      1231716         Effective Prompting Fundamentals         Kelvin Lim                57       True           True
+2026-03      1268935         Implementing Effective Coaching Framew   Serene Kwek               12       True           True
+2026-03      1268964         Innovative Written Communication Skill   Dianna Lane               16       True           True
+2026-03      1230697         Mental Resilience and Workplace Wellne   Kenny Ong                 9        True           True
+2026-03      1271243         Proven Affiliate Marketing Strategies    Nelson Low                60       True           True
+2026-03      1231149         Proven Affiliate Marketing Strategies    Paul Lim                  9        True           True
+2026-03      1283356         Effective People Management              Victoria Grace            24       True           True
+2026-03      1231055         Effective Presentation Skills            Buvanesh Jayamogan        12       True           True
+2026-03      1269381         Foundations of Leadership: Leading the   Krystin Kee               15       True           True
+2026-03      1281776         Advanced Prompting Strategies            Irene David               27       True           True
+2026-03      1281789         Advanced Prompting Strategies            Vince Shen                36       True           True
+2026-03      1232150         AI Content Creation for Productivity     Joshua Judah              42       True           True
+2026-03      1232085         AI Content Creation for Productivity     Kala Rani                 30       True           True
+2026-03      1269030         Effective Productivity Techniques        Trish Ng                  15       True           True
+2026-03      1231717         Effective Prompting Fundamentals         Qisti Razan Putra         30       True           True
+2026-03      1231194         Proven Affiliate Marketing Strategies    Usman Dione Choo          60       True           True
+2026-03      1277673         Advanced Prompting Strategies            Abel                      78       True           True
+2026-03      1231680         Digital Safety Fundamentals              Go Seng Bing              39       True           True
+2026-03      1231691         Digital Safety Fundamentals              JC Tan                    33       True           True
+2026-03      1231142         Digital Safety Fundamentals              Paul Tan                  45       True           True
+2026-03      1277700         Effective Presentation Skills            Timothy Thevathasan       12       True           True
+2026-03      1268930         Implementing Effective Coaching Framew   Dennis Yap                24       True           True
+2026-03      1271246         Introduction to AI Tools for Content C   Edmond Tung               60       True           False
+2026-03      1298020         Introduction to AI Tools for Content C   Jayden Khor               33       True           False
+2026-03      1230509         Introduction to AI Tools for Content C   Kelvin Ling               78       True           False
+2026-03      1281909         Introduction to AI Tools for Content C   Nicole Koh                30       True           False
+2026-03      1230360         Introduction to AI Tools for Content C   Wang Junjie               63       True           False
+2026-03      1231704         Proven Affiliate Marketing Strategies    Grace Koh                 60       True           True
+2026-03      1231191         Proven Affiliate Marketing Strategies    Ramli Nawee               33       True           True
+2026-03      1287178         Crisis and Conflict Management           Vikram Raj                30       True           True
+2026-03      1230784         Effective Employee Communication Strat   Vikram Raj                15       True           True
+2026-04      1270697         Advanced Prompting Strategies            Abel Judah                57       True           True
+2026-04      1270893         Advanced Prompting Strategies            Abel Judah                57       True           True
+2026-04      1270917         Advanced Prompting Strategies            Daryl Toh                 78       True           True
+2026-04      1270853         Advanced Prompting Strategies            Wang Junjie               48       True           True
+2026-04      1237965         AI Content Creation for Productivity     Boaz Judah                78       True           True
+2026-04      1318464         AI Content Creation for Productivity     Buvanesh Jayamogan        45       True           True
+2026-04      1238020         AI Content Creation for Productivity     Daryl Kang                69       True           True
+2026-04      1237556         AI Content Creation for Productivity     Jason Jeremiah Lim        66       True           True
+2026-04      1237354         Digital Safety Fundamentals              Qisti Razan Putra         12       True           True
+2026-04      1281918         Effective People Management              William Chua              48       True           True
+2026-04      1237370         Effective Presentation Skills            Timothy Thevathasan       40       True           True
+2026-04      1283369         Effective Productivity Techniques        Joey Cai                  3        True           True
+2026-04      1316324         Effective Prompting Fundamentals         Chua Robin                60       True           True
+2026-04      1269448         Effective Prompting Fundamentals         Joshua Judah              54       True           True
+2026-04      1269638         Effective Prompting Fundamentals         Joshua Judah              63       True           True
+2026-04      1269631         Effective Prompting Fundamentals         Linda Yeo                 72       True           True
+2026-04      1269457         Effective Prompting Fundamentals         Ng Kian Seng              51       True           True
+2026-04      1271032         Proven Affiliate Marketing Strategies    Alvin Phang               72       True           True
+2026-04      1271017         Proven Affiliate Marketing Strategies    Grace Koh                 90       True           True
+2026-04      1281923         Critical Thinking Skills for Effective   Gold Poovan               24       True           True
+2026-04      1271015         Implementing Effective Coaching Framew   Serene Kwek               15       True           True
+2026-04      1300565         Setting up TikTok Shop and Running Adv   Nelson Low                18       True           True
+2026-04      1237970         AI Content Creation for Productivity     JC Tan                    54       True           True
+2026-04      1238023         AI Content Creation for Productivity     Ng Choon Huat             66       True           True
+2026-04      1269684         Effective Prompting Fundamentals         Nizam                     66       True           True
+2026-04      1269632         Effective Prompting Fundamentals         Vince Shen                48       True           True
+2026-04      1271018         Proven Affiliate Marketing Strategies    Paul Lim                  57       True           True
+2026-04      1298725         Proven Affiliate Marketing Strategies    Usman Dione Choo          33       True           True
+2026-04      1270954         Advanced Prompting Strategies            Alex Fong                 63       True           True
+2026-04      1306033         Advanced Prompting Strategies            Jeet kaur                 69       True           True
+2026-04      1270883         Advanced Prompting Strategies            Kelvin Lim                75       True           True
+2026-04      1237547         AI Content Creation for Productivity     John Amos Tan             69       True           True
+2026-04      1237355         Digital Safety Fundamentals              Chen Chen                 33       True           True
+2026-04      1271190         Innovative Written Communication Skill   Boaz Judah                9        True           True
+2026-04      1270767         Mental Resilience and Workplace Wellne   William Chua              27       True           True
+2026-05      1272466         Advanced Prompting Strategies            Abel Judah                78       True           True
+2026-05      1314472         Advanced Prompting Strategies            Alvina Fu                 51       True           True
+2026-05      1272462         Advanced Prompting Strategies            Jeet kaur                 66       True           True
+2026-05      1272387         AI Content Creation for Productivity     Alvin Phang               42       True           True
+2026-05      1272393         AI Content Creation for Productivity     Boaz Judah                78       True           True
+2026-05      1272406         AI Content Creation for Productivity     Daryl Kang                69       True           True
+2026-05      1271854         AI Content Creation for Productivity     Joshua Judah              36       True           True
+2026-05      1285677         Critical Thinking Skills for Effective   Vikram Raj                21       True           True
+2026-05      1285673         Effective People Management              William Chua              51       True           True
+2026-05      1272442         Effective Productivity Techniques        Chua Robin                24       True           True
+2026-05      1272423         Effective Prompting Fundamentals         Daryl Toh                 60       True           True
+2026-05      1272426         Effective Prompting Fundamentals         Doreen Lim                69       True           True
+2026-05      1271946         Implementing Effective Coaching Framew   Victoria Grace            21       True           True
+2026-05      1324879         Proven Affiliate Marketing Strategies    David Hu                  39       True           True
+2026-05      1271972         Proven Affiliate Marketing Strategies    Grace Koh                 81       True           True
+2026-05      1272374         Digital Safety Fundamentals              Paul Tan                  27       True           True
+2026-05      1272419         Effective Prompting Fundamentals         Buvanesh Jayamogan        63       True           True
+2026-05      1272435         Effective Prompting Fundamentals         Jason Jeremiah Lim        51       True           True
+2026-05      1271959         Setting up TikTok Shop and Running Adv   Usman Dione Choo          27       True           True
+2026-05      1272472         Advanced Prompting Strategies            Kala Rani                 51       True           True
+2026-05      1329083         AI Content Creation for Productivity     Nelson Low                48       True           True
+2026-05      1272385         AI Content Creation for Productivity     Ng Choon Huat             66       True           True
+2026-05      1271852         AI Content Creation for Productivity     Qisti Razan Putra         36       True           True
+2026-05      1271998         Proven Affiliate Marketing Strategies    Paul Lim                  69       True           True
+2026-05      1326289         Advanced Prompting Strategies            Amirul                    36       True           True
+2026-05      1272474         Advanced Prompting Strategies            John Amos Tan             78       True           True
+2026-05      1339767         AI Content Creation for Productivity     Gold Poovan               33       True           True
+2026-05      1272388         AI Content Creation for Productivity     Nicholas Lim              27       True           True
+2026-05      1272392         AI Content Creation for Productivity     Ranford Neo               66       True           True
+2026-05      1339451         Effective Prompting Fundamentals         Kelvin Lim                48       True           True
+2026-05      1272459         Mental Resilience and Workplace Wellne   Victoria Grace            20       True           True
+
+Total selected runs: 186
+
+================================================================================
+TRAINER COVERAGE BY MONTH
+================================================================================
+Month        Trainer                        Total    Checked    Coverage%    Passes25%
+--------------------------------------------------------------------------------
+2025-12      Abel                           1        0          0.0          False
+2025-12      Betsy Ng                       1        0          0.0          False
+2025-12      Boaz Judah                     1        0          0.0          False
+2025-12      Irene David                    1        0          0.0          False
+2025-12      Ng Kian Seng                   1        0          0.0          False
+2025-12      Nizam                          1        0          0.0          False
+2025-12      Patrick Chong                  1        0          0.0          False
+2025-12      Trish Ng                       1        1          100.0        True
+2026-01      Abel                           1        1          100.0        True
+2026-01      Abraham Judah                  1        0          0.0          False
+2026-01      Alex Fong                      1        1          100.0        True
+2026-01      Alvin Phang                    2        0          0.0          False
+2026-01      Alvina Fu                      2        2          100.0        True
+2026-01      Amirul                         2        2          100.0        True
+2026-01      Andy Ang                       1        0          0.0          False
+2026-01      Boaz Judah                     1        0          0.0          False
+2026-01      Buvanesh Jayamogan             1        0          0.0          False
+2026-01      Daryl Kang                     3        0          0.0          False
+2026-01      Daryl Toh                      1        0          0.0          False
+2026-01      David Hu                       1        0          0.0          False
+2026-01      Dianna Lane                    1        0          0.0          False
+2026-01      Edmond Tung                    1        0          0.0          False
+2026-01      Elaine Teo                     1        0          0.0          False
+2026-01      Elijah Tay                     1        1          100.0        True
+2026-01      Go Seng Bing                   1        0          0.0          False
+2026-01      Gold Poovan                    1        0          0.0          False
+2026-01      Grace Koh                      2        0          0.0          False
+2026-01      Ivan Tay                       1        1          100.0        True
+2026-01      JC Tan                         1        0          0.0          False
+2026-01      Jason Jeremiah Lim             1        0          0.0          False
+2026-01      Jayden Khor                    1        1          100.0        True
+2026-01      Jeet kaur                      1        0          0.0          False
+2026-01      Jerome Siew                    1        0          0.0          False
+2026-01      John Amos Tan                  1        0          0.0          False
+2026-01      Joshua Judah                   2        1          50.0         True
+2026-01      Kala Rani                      4        3          75.0         True
+2026-01      Kelvin Lim                     1        0          0.0          False
+2026-01      Krystin Kee                    2        0          0.0          False
+2026-01      Nelson Low                     2        0          0.0          False
+2026-01      Ng Choon Huat                  1        1          100.0        True
+2026-01      Nicole Koh                     1        1          100.0        True
+2026-01      Paul Lim                       2        0          0.0          False
+2026-01      Paul Tan                       2        1          50.0         True
+2026-01      Qisti Razan Putra              1        0          0.0          False
+2026-01      Ramli Nawee                    1        0          0.0          False
+2026-01      Ranford Neo                    2        2          100.0        True
+2026-01      Serene Kwek                    1        1          100.0        True
+2026-01      Solomon Kang                   1        0          0.0          False
+2026-01      Timothy Thevathasan            1        0          0.0          False
+2026-01      Usman Dione Choo               2        0          0.0          False
+2026-01      Victoria Grace                 1        0          0.0          False
+2026-01      Vikram Raj                     3        0          0.0          False
+2026-01      Vince Shen                     1        0          0.0          False
+2026-01      Wang Junjie                    3        3          100.0        True
+2026-01      William Chua                   1        1          100.0        True
+2026-01      William Lee                    1        0          0.0          False
+2026-02      Abel                           2        0          0.0          False
+2026-02      Abraham Judah                  1        0          0.0          False
+2026-02      Alex Fong                      1        0          0.0          False
+2026-02      Alvin Phang                    1        0          0.0          False
+2026-02      Alvina Fu                      2        0          0.0          False
+2026-02      Amirul                         1        1          100.0        True
+2026-02      Andrew Ang                     1        0          0.0          False
+2026-02      Andy Ang                       1        1          100.0        True
+2026-02      Betsy Ng                       1        0          0.0          False
+2026-02      Boaz Judah                     1        0          0.0          False
+2026-02      Buvanesh Jayamogan             1        0          0.0          False
+2026-02      Cheak Hong Ian                 1        0          0.0          False
+2026-02      Chen Chen                      1        0          0.0          False
+2026-02      Daryl Kang                     2        0          0.0          False
+2026-02      Daryl Toh                      2        1          50.0         True
+2026-02      David Hu                       1        0          0.0          False
+2026-02      Dianna Lane                    1        0          0.0          False
+2026-02      Edmond Tung                    1        0          0.0          False
+2026-02      Elijah Tay                     1        1          100.0        True
+2026-02      Gold Poovan                    1        0          0.0          False
+2026-02      Irene David                    1        1          100.0        True
+2026-02      Jason Jeremiah Lim             1        0          0.0          False
+2026-02      Jeet kaur                      1        0          0.0          False
+2026-02      John Amos Tan                  2        0          0.0          False
+2026-02      Joshua Judah                   2        0          0.0          False
+2026-02      Kala Rani                      1        0          0.0          False
+2026-02      Kelvin Lim                     1        0          0.0          False
+2026-02      Krystin Kee                    1        0          0.0          False
+2026-02      Nelson Low                     1        0          0.0          False
+2026-02      Ng Choon Huat                  1        0          0.0          False
+2026-02      Ng Kian Seng                   1        0          0.0          False
+2026-02      Nicole Koh                     1        0          0.0          False
+2026-02      Paul Lim                       2        0          0.0          False
+2026-02      Paul Tan                       1        0          0.0          False
+2026-02      Ranford Neo                    1        0          0.0          False
+2026-02      Serene Kwek                    1        1          100.0        True
+2026-02      Timothy Thevathasan            1        1          100.0        True
+2026-02      Usman Dione Choo               1        1          100.0        True
+2026-02      Vikram Raj                     3        0          0.0          False
+2026-02      Vince Shen                     1        0          0.0          False
+2026-02      Wang Junjie                    1        0          0.0          False
+2026-02      William Chua                   1        0          0.0          False
+2026-03      Abel                           1        0          0.0          False
+2026-03      Alex Fong                      1        0          0.0          False
+2026-03      Alvin Phang                    2        1          50.0         True
+2026-03      Alvina Fu                      3        1          33.3         True
+2026-03      Amirul                         4        1          25.0         True
+2026-03      Andy Ang                       2        1          50.0         True
+2026-03      Betsy Ng                       1        0          0.0          False
+2026-03      Boaz Judah                     4        0          0.0          False
+2026-03      Buvanesh Jayamogan             1        0          0.0          False
+2026-03      Chen Chen                      1        0          0.0          False
+2026-03      Daryl Kang                     4        0          0.0          False
+2026-03      Daryl Toh                      4        0          0.0          False
+2026-03      Dennis Yap                     1        0          0.0          False
+2026-03      Dianna Lane                    1        0          0.0          False
+2026-03      Edmond Tung                    1        0          0.0          False
+2026-03      Elijah Tay                     1        1          100.0        True
+2026-03      Go Seng Bing                   1        0          0.0          False
+2026-03      Gold Poovan                    1        0          0.0          False
+2026-03      Grace Koh                      1        0          0.0          False
+2026-03      Irene David                    1        0          0.0          False
+2026-03      JC Tan                         1        0          0.0          False
+2026-03      Jason Jeremiah Lim             1        0          0.0          False
+2026-03      Jayden Khor                    1        0          0.0          False
+2026-03      Jeslyn Lim                     1        0          0.0          False
+2026-03      Joey Cai                       3        1          33.3         True
+2026-03      John Amos Tan                  2        0          0.0          False
+2026-03      Joshua Judah                   2        0          0.0          False
+2026-03      Kala Rani                      2        0          0.0          False
+2026-03      Kelvin Lim                     1        0          0.0          False
+2026-03      Kelvin Ling                    1        0          0.0          False
+2026-03      Kenny Ong                      1        0          0.0          False
+2026-03      Krystin Kee                    1        0          0.0          False
+2026-03      Linda Yeo                      2        1          50.0         True
+2026-03      Nelson Low                     1        0          0.0          False
+2026-03      Ng Choon Huat                  4        1          25.0         True
+2026-03      Nicole Koh                     1        0          0.0          False
+2026-03      Paul Lim                       1        0          0.0          False
+2026-03      Paul Tan                       1        0          0.0          False
+2026-03      Qisti Razan Putra              1        0          0.0          False
+2026-03      Ramli Nawee                    1        0          0.0          False
+2026-03      Ranford Neo                    3        1          33.3         True
+2026-03      Serene Kwek                    2        0          0.0          False
+2026-03      Timothy Thevathasan            1        0          0.0          False
+2026-03      Trish Ng                       1        0          0.0          False
+2026-03      Usman Dione Choo               2        0          0.0          False
+2026-03      Victoria Grace                 2        0          0.0          False
+2026-03      Vikram Raj                     3        0          0.0          False
+2026-03      Vince Shen                     1        0          0.0          False
+2026-03      Wang Junjie                    1        0          0.0          False
+2026-03      William Chua                   2        0          0.0          False
+2026-04      Abel Judah                     5        0          0.0          False
+2026-04      Alex Fong                      1        0          0.0          False
+2026-04      Alvin Phang                    2        0          0.0          False
+2026-04      Alvina Fu                      1        1          100.0        True
+2026-04      Amirul                         2        1          50.0         True
+2026-04      Andy Ang                       1        1          100.0        True
+2026-04      Boaz Judah                     4        0          0.0          False
+2026-04      Buvanesh Jayamogan             1        0          0.0          False
+2026-04      Chen Chen                      1        0          0.0          False
+2026-04      Chua Robin                     1        0          0.0          False
+2026-04      Daryl Kang                     3        0          0.0          False
+2026-04      Daryl Toh                      4        0          0.0          False
+2026-04      Doreen Lim                     2        1          50.0         True
+2026-04      Edmond Tung                    2        1          50.0         True
+2026-04      Elijah Tay                     1        1          100.0        True
+2026-04      Gold Poovan                    1        0          0.0          False
+2026-04      Grace Koh                      4        0          0.0          False
+2026-04      JC Tan                         1        0          0.0          False
+2026-04      Jason Jeremiah Lim             4        0          0.0          False
+2026-04      Jeet kaur                      1        0          0.0          False
+2026-04      Joey Cai                       1        0          0.0          False
+2026-04      John Amos Tan                  1        0          0.0          False
+2026-04      Joshua Judah                   5        0          0.0          False
+2026-04      Kala Rani                      2        1          50.0         True
+2026-04      Kelvin Lim                     1        0          0.0          False
+2026-04      Kenny Ong                      1        1          100.0        True
+2026-04      Linda Yeo                      4        0          0.0          False
+2026-04      Nelson Low                     1        0          0.0          False
+2026-04      Ng Choon Huat                  2        0          0.0          False
+2026-04      Ng Kian Seng                   1        0          0.0          False
+2026-04      Nizam                          2        0          0.0          False
+2026-04      Paul Lim                       2        0          0.0          False
+2026-04      Paul Tan                       1        1          100.0        True
+2026-04      Qisti Razan Putra              1        0          0.0          False
+2026-04      Ranford Neo                    4        2          50.0         True
+2026-04      Serene Kwek                    1        0          0.0          False
+2026-04      Timothy Thevathasan            1        0          0.0          False
+2026-04      Trish Ng                       1        1          100.0        True
+2026-04      Usman Dione Choo               2        0          0.0          False
+2026-04      Victoria Grace                 2        1          50.0         True
+2026-04      Vikram Raj                     3        1          33.3         True
+2026-04      Vince Shen                     2        0          0.0          False
+2026-04      Wang Junjie                    5        1          20.0         False
+2026-04      William Chua                   2        0          0.0          False
+2026-05      Abel Judah                     3        0          0.0          False
+2026-05      Alex Fong                      1        1          100.0        True
+2026-05      Alvin Phang                    2        0          0.0          False
+2026-05      Alvina Fu                      3        0          0.0          False
+2026-05      Amirul                         1        0          0.0          False
+2026-05      Boaz Judah                     3        0          0.0          False
+2026-05      Buvanesh Jayamogan             1        0          0.0          False
+2026-05      Chua Robin                     3        0          0.0          False
+2026-05      Daryl Kang                     4        0          0.0          False
+2026-05      Daryl Toh                      2        0          0.0          False
+2026-05      David Fong                     1        1          100.0        True
+2026-05      David Hu                       1        0          0.0          False
+2026-05      Doreen Lim                     2        0          0.0          False
+2026-05      Gold Poovan                    1        0          0.0          False
+2026-05      Grace Koh                      3        0          0.0          False
+2026-05      Jason Jeremiah Lim             1        0          0.0          False
+2026-05      Jeet kaur                      1        0          0.0          False
+2026-05      Jeremy Huang                   1        1          100.0        True
+2026-05      Joey Cai                       1        1          100.0        True
+2026-05      John Amos Tan                  1        0          0.0          False
+2026-05      Joshua Judah                   2        0          0.0          False
+2026-05      Kala Rani                      1        0          0.0          False
+2026-05      Kelvin Lim                     1        0          0.0          False
+2026-05      Linda Yeo                      4        1          25.0         True
+2026-05      Nelson Low                     2        0          0.0          False
+2026-05      Ng Choon Huat                  1        0          0.0          False
+2026-05      Nicholas Lim                   1        0          0.0          False
+2026-05      Nicole Koh                     1        1          100.0        True
+2026-05      Paul Lim                       2        0          0.0          False
+2026-05      Paul Tan                       1        0          0.0          False
+2026-05      Qisti Razan Putra              1        0          0.0          False
+2026-05      Ranford Neo                    1        0          0.0          False
+2026-05      Serene Kwek                    1        1          100.0        True
+2026-05      Timothy Thevathasan            1        1          100.0        True
+2026-05      Usman Dione Choo               2        0          0.0          False
+2026-05      Victoria Grace                 2        0          0.0          False
+2026-05      Vikram Raj                     2        0          0.0          False
+2026-05      Vince Shen                     2        1          50.0         True
+2026-05      Wang Junjie                    2        1          50.0         True
+2026-05      William Chua                   1        0          0.0          False
+
+================================================================================
+COURSE COVERAGE BY MONTH
+================================================================================
+Month        Course                                        Total    Checked    Coverage%    Passes25%
+--------------------------------------------------------------------------------
+2025-12      AI Content Creation for Productivity          2        0          0.0          False
+2025-12      Effective People Management                   1        0          0.0          False
+2025-12      Effective Presentation Skills                 1        0          0.0          False
+2025-12      Effective Prompting Fundamentals              3        0          0.0          False
+2025-12      Sake and Whisky Appreciation                  1        1          100.0        True
+2026-01      AI Content Creation for Productivity          6        0          0.0          False
+2026-01      Achieve Sales Targets With Proven Technique   1        0          0.0          False
+2026-01      Advanced Prompting Strategies                 2        0          0.0          False
+2026-01      Create a Website Using WIX in 2.5 Days        1        0          0.0          False
+2026-01      Crisis and Conflict Management                1        0          0.0          False
+2026-01      Critical Thinking Skills for Effective Deci   2        0          0.0          False
+2026-01      Digital Safety Fundamentals                   2        0          0.0          False
+2026-01      Effective Employee Communication Strategies   2        2          100.0        True
+2026-01      Effective People Management                   1        0          0.0          False
+2026-01      Effective Presentation Skills                 1        0          0.0          False
+2026-01      Effective Productivity Techniques             1        0          0.0          False
+2026-01      Effective Prompting Fundamentals              3        0          0.0          False
+2026-01      Fostering Good Relationship between Peers     1        0          0.0          False
+2026-01      Foundations of Leadership: Leading the Way    1        0          0.0          False
+2026-01      Implementing Effective Coaching Frameworks    1        0          0.0          False
+2026-01      Innovative Communication Methods              2        1          50.0         True
+2026-01      Introduction to AI Tools for Content Creati   17       17         100.0        True
+2026-01      Mental Resilience and Workplace Wellness      2        0          0.0          False
+2026-01      Proven Affiliate Marketing Strategies         11       0          0.0          False
+2026-01      Sake and Whisky Appreciation                  3        1          33.3         True
+2026-01      Search Engine Optimization (SEO) Basic Tech   1        0          0.0          False
+2026-01      Setting up TikTok Shop and Running Advertis   2        0          0.0          False
+2026-01      The Art of Persuasion                         1        0          0.0          False
+2026-01      Wine Etiquette & Appreciation                 3        2          66.7         True
+2026-02      AI Content Creation for Productivity          4        0          0.0          False
+2026-02      Advanced Prompting Strategies                 3        0          0.0          False
+2026-02      Create a Website Using WIX in 2.5 Days        1        0          0.0          False
+2026-02      Crisis and Conflict Management                1        0          0.0          False
+2026-02      Critical Thinking Skills for Effective Deci   1        0          0.0          False
+2026-02      Digital Safety Fundamentals                   2        0          0.0          False
+2026-02      Effective Employee Communication Strategies   1        1          100.0        True
+2026-02      Effective People Management                   2        0          0.0          False
+2026-02      Effective Presentation Skills                 1        0          0.0          False
+2026-02      Effective Productivity Techniques             3        0          0.0          False
+2026-02      Effective Prompting Fundamentals              7        0          0.0          False
+2026-02      Fostering Good Relationship between Peers     1        0          0.0          False
+2026-02      Foundations of Leadership: Leading the Way    3        0          0.0          False
+2026-02      How to Run Successful Facebook/Instagram Ad   1        0          0.0          False
+2026-02      Implementing Effective Coaching Frameworks    1        0          0.0          False
+2026-02      Innovative Communication Methods              1        1          100.0        True
+2026-02      Introduction to AI Tools for Content Creati   6        3          50.0         True
+2026-02      Mental Resilience and Workplace Wellness      1        0          0.0          False
+2026-02      Proven Affiliate Marketing Strategies         5        0          0.0          False
+2026-02      Run Successful Google Search Engine Marketi   1        0          0.0          False
+2026-02      Sake and Whisky Appreciation                  1        1          100.0        True
+2026-02      Setting up TikTok Shop and Running Advertis   1        1          100.0        True
+2026-02      The Art of Persuasion                         1        1          100.0        True
+2026-02      Wine Etiquette & Appreciation                 2        0          0.0          False
+2026-03      AI Content Creation for Productivity          17       0          0.0          False
+2026-03      Advanced Prompting Strategies                 7        0          0.0          False
+2026-03      Crisis and Conflict Management                1        0          0.0          False
+2026-03      Critical Thinking Skills for Effective Deci   1        0          0.0          False
+2026-03      Digital Safety Fundamentals                   6        0          0.0          False
+2026-03      Effective Employee Communication Strategies   1        0          0.0          False
+2026-03      Effective People Management                   2        0          0.0          False
+2026-03      Effective Presentation Skills                 2        0          0.0          False
+2026-03      Effective Productivity Techniques             4        0          0.0          False
+2026-03      Effective Prompting Fundamentals              8        0          0.0          False
+2026-03      Foundations of Leadership: Leading the Way    1        0          0.0          False
+2026-03      Implementing Effective Coaching Frameworks    2        0          0.0          False
+2026-03      Innovative Written Communication Skills for   1        0          0.0          False
+2026-03      Introduction to AI Tools for Content Creati   16       6          37.5         True
+2026-03      Mental Resilience and Workplace Wellness      2        0          0.0          False
+2026-03      Proven Affiliate Marketing Strategies         7        0          0.0          False
+2026-03      Sake and Whisky Appreciation                  2        1          50.0         True
+2026-03      Setting up TikTok Shop and Running Advertis   1        1          100.0        True
+2026-03      The Art of Persuasion                         2        1          50.0         True
+2026-04      AI Content Creation for Productivity          15       0          0.0          False
+2026-04      Advanced Prompting Strategies                 14       0          0.0          False
+2026-04      Crisis and Conflict Management                1        1          100.0        True
+2026-04      Critical Thinking Skills for Effective Deci   3        0          0.0          False
+2026-04      Digital Safety Fundamentals                   2        0          0.0          False
+2026-04      Effective Employee Communication Strategies   1        1          100.0        True
+2026-04      Effective People Management                   2        0          0.0          False
+2026-04      Effective Presentation Skills                 1        0          0.0          False
+2026-04      Effective Productivity Techniques             1        0          0.0          False
+2026-04      Effective Prompting Fundamentals              17       0          0.0          False
+2026-04      Implementing Effective Coaching Frameworks    2        0          0.0          False
+2026-04      Innovative Written Communication Skills for   1        0          0.0          False
+2026-04      Introduction to AI Tools for Content Creati   12       8          66.7         True
+2026-04      Mental Resilience and Workplace Wellness      1        0          0.0          False
+2026-04      Proven Affiliate Marketing Strategies         7        0          0.0          False
+2026-04      Sake and Whisky Appreciation                  5        4          80.0         True
+2026-04      Setting up TikTok Shop and Running Advertis   3        0          0.0          False
+2026-04      The Art of Persuasion                         2        1          50.0         True
+2026-05      AI Content Creation for Productivity          14       0          0.0          False
+2026-05      Advanced Prompting Strategies                 11       0          0.0          False
+2026-05      Critical Thinking Skills for Effective Deci   1        0          0.0          False
+2026-05      Digital Safety Fundamentals                   2        0          0.0          False
+2026-05      Effective Employee Communication Strategies   2        1          50.0         True
+2026-05      Effective People Management                   1        0          0.0          False
+2026-05      Effective Productivity Techniques             1        0          0.0          False
+2026-05      Effective Prompting Fundamentals              15       0          0.0          False
+2026-05      Implementing Effective Coaching Frameworks    1        0          0.0          False
+2026-05      Introduction to AI Tools for Content Creati   7        7          100.0        True
+2026-05      Mental Resilience and Workplace Wellness      1        0          0.0          False
+2026-05      Proven Affiliate Marketing Strategies         7        0          0.0          False
+2026-05      Setting up TikTok Shop and Running Advertis   1        0          0.0          False
+2026-05      The Art of Persuasion                         3        2          66.7         True
